@@ -1,5 +1,5 @@
 {
- "fetched_at_utc": "2026-12-03T19:52:08+00:00",
+ "fetched_at_utc": "2026-12-03T20:18:48+00:00",
  "melbourne_date": "2026-12-04",
  "price_yahoo": {
   "sessions": [
@@ -947,11 +947,11 @@
     },
     {
      "date": "2026-12-03",
-     "close": 7389.56
+     "close": 7401.0
     }
    ],
-   "price": 7389.56,
-   "market_time_utc": "2026-12-03T19:52+00:00",
+   "price": 7401.0,
+   "market_time_utc": "2026-12-03T20:18+00:00",
    "state": "open",
    "exchange_tz": "America/New_York",
    "name": "S&P 500"
@@ -1045,11 +1045,11 @@
     },
     {
      "date": "2026-12-03",
-     "close": 24695.14
+     "close": 24762.29
     }
    ],
-   "price": 24695.139,
-   "market_time_utc": "2026-12-03T19:52+00:00",
+   "price": 24762.287,
+   "market_time_utc": "2026-12-03T20:18+00:00",
    "state": "open",
    "exchange_tz": "America/New_York",
    "name": "Nasdaq"
@@ -1060,14 +1060,14 @@
   "displayName": "ION VIDEO LTD",
   "priceAsk": 0.81,
   "priceBid": 0.735,
-  "priceChange": 0.015000000000000013,
-  "priceChangePercent": 2.027027027027029,
+  "priceChange": 0,
+  "priceChangePercent": 0,
   "priceLast": 0.755,
   "sector": "Information Technology",
   "industryGroup": "Software & Services",
   "securityType": 1,
   "symbol": "IOV",
-  "volume": 4199,
+  "volume": 0,
   "xid": "35079877",
   "marketCap": 104689549,
   "statusCode": "RE"
@@ -1076,9 +1076,7 @@
   "isin": "AU0000440992",
   "priceAsk": 0.81,
   "priceBid": 0.735,
-  "priceClose": 0.74,
-  "priceDayHigh": 0.775,
-  "priceDayLow": 0.735,
+  "priceClose": 0.755,
   "priceFiftyTwoWeekHigh": 0.985,
   "priceFiftyTwoWeekLow": 0.1,
   "volumeAverage": 86307.116279,
@@ -1359,17 +1357,6 @@
    "google_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWVR1ejNqbnVtT0lfY1NIdlM2dHdjU2UwNGNOcnpCWGJ1Q1JQV3RuOHlDU0hsbUo4eUp0Yklrbm9rR2hDbFFzZTFvX1RiVk43U0s4RVlPaWFEZk9ReU9xQkhWc2pfVmJ3MjcyeVp6Nk16OEttSzFCRjQ3NEkwU2d1OWdRSkpYUXpRQnRqNWZlakVZSk5MNkZhRUlDSzQ2eGlsRVVIQjgxLU9Sa3o2YVMzbE1Mbw?oc=5"
   },
   {
-   "title": "IOV:ASX Announcement - Alteration in Proposed Performance-Based Securities - 13 Nov 2026 - Market Index",
-   "link": "https://www.marketindex.com.au/asx/iov/announcements/alteration-in-proposed-performancebased-securities-6A1354988",
-   "published": "2026-11-14T09:49:43+00:00",
-   "outlet": "Market Index",
-   "outlet_url": "https://www.marketindex.com.au",
-   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
-   "edition": "AU",
-   "via": "google_news",
-   "google_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcFd4YzBXTlAtd3JyNm5ndVNURXhfUWV3SkRWMmFjUndFRWYweUNPclkxajJSQk5HZFdleVZibjl0dFFONC1sX3dPRVFRZ00zYVZ2dENLeXN3UWk2TnNjSlRjWHB6WENwTWYxeG9qaUplOWZzSURlcF9uSWtvdlZzNmJ2M1FhV1dxbzRpSjFpS2NsLWJ0Q0Zvb1RGZ2J4NXhGajYzb1paTFpkV0pKTGNReUE0QQ?oc=5"
-  },
-  {
    "title": "Ion Video Ltd (ASX:IOV) ASX Announcements - Market Index",
    "link": "https://www.marketindex.com.au/asx/iov/announcements",
    "published": "2026-02-19T11:59:44+00:00",
@@ -1521,6 +1508,17 @@
    "via": "google_news"
   },
   {
+   "title": "LNU News | Today's Linius Technologies News - Market Index",
+   "link": "https://www.marketindex.com.au/asx/lnu/news",
+   "published": "2025-11-19T06:46:36+00:00",
+   "outlet": "Market Index",
+   "outlet_url": "https://www.marketindex.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news",
+   "google_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PUVlsQmQyc2lrZlBZdUdjZW9weGhpaDNnOGxNLWZ5c2JJZ3JSU01VcW95dE52Z09TR2RMS29YTEhqMW1ILV9pYV9ZQTBjMzF0NTZOOFJ3?oc=5"
+  },
+  {
    "title": "Criterion: The ASX minnow with a solution for on-the-nose ‘Big DC’ - Stockhead",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYk8yWE9xRW5PdEY0QUFPbUdPbTJlbTU2Wlh3TDJiRVpkTlZ6ZDBYZlVueXItOTRGWVRjVm9rTE4takZMbndQNUxwVDZvdEFVbXItejhLd0ZSVVJtRFFPSWpHUElyNzN4dDkyS1U4cElybzFXbXFHT3h3c25rcExIOUhEZ3lHOG9HRFZIam12azNUb1hsbmwxUGVHWmJUOWttaFpqd2R3?oc=5",
    "published": "2026-11-06T08:00:00+00:00",
@@ -1542,15 +1540,15 @@
    "google_link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfRlljNUpHM1hkbG5zNDBXVHNua3RSN3JEQXdZdHlMMEZJT3BBTUZPbEc4bUFHc0dmWWdaajVkal9mU1NpQ09aX0JDYl9tZ1k?oc=5"
   },
   {
-   "title": "IOV:ASX Announcement - Response to ASX Price Query - 17 Nov 2026 - Market Index",
-   "link": "https://www.marketindex.com.au/asx/iov/announcements/response-to-asx-price-query-6A1355317",
-   "published": "2026-11-17T05:42:57+00:00",
+   "title": "IOV:ASX Announcement - Alteration in Proposed Performance-Based Securities - 13 Nov 2026 - Market Index",
+   "link": "https://www.marketindex.com.au/asx/iov/announcements/alteration-in-proposed-performancebased-securities-6A1354988",
+   "published": "2026-11-13T08:00:00+00:00",
    "outlet": "Market Index",
    "outlet_url": "https://www.marketindex.com.au",
    "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
    "edition": "AU",
    "via": "google_news",
-   "google_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzJDb043UDRBYVRsLTVQTWVUT19kME9LM1IxVXlzMkZOZFFuaEtPdnR5RmNPY3A0VkpfZFZrQ3RVM2plMG5OcEd4RFFnVWRRTmllV0lPbF9tZ0xJNjBIZEtqaTQtS1pyWVVxQWxpNXlZNVllYlNESko0YWNNMnREejliRE83MG8xWk0takJhWkVpdk9N?oc=5"
+   "google_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcFd4YzBXTlAtd3JyNm5ndVNURXhfUWV3SkRWMmFjUndFRWYweUNPclkxajJSQk5HZFdleVZibjl0dFFONC1sX3dPRVFRZ00zYVZ2dENLeXN3UWk2TnNjSlRjWHB6WENwTWYxeG9qaUplOWZzSURlcF9uSWtvdlZzNmJ2M1FhV1dxbzRpSjFpS2NsLWJ0Q0Zvb1RGZ2J4NXhGajYzb1paTFpkV0pKTGNReUE0QQ?oc=5"
   },
   {
    "title": "IOV:ASX Announcement - A$1m Strategic Investment by Priority Impact CEO and Founder - 11 Nov 2026 - Market Index",
@@ -1573,17 +1571,6 @@
    "edition": "AU",
    "via": "google_news",
    "google_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU0N2N0V3Nk1XNkF1S0NKRzlXeHdzcWR2dFVvWU5xMU1oeWFLODBldEJBcGY4UGJaSTdDUEJNdHVJS2J2czZRb2RDWi1zam1PTGtTM1NSVUFzTUIxd0hJby1aRGxxN0ZLaGZHdW9XTS1pV3BSZEg0bkwyaEZRdjdTMnlKNFh2czVkQ1hJM2VGS3VhdW5vMFIxNnZMQ0RQV0U0QmVUNFFlaW9rQQ?oc=5"
-  },
-  {
-   "title": "IOV:ASX Announcement - Notification regarding unquoted securities - LNU - 03 Oct 2025 - Market Index",
-   "link": "https://www.marketindex.com.au/asx/iov/announcements/notification-regarding-unquoted-securities-lnu-6A1288080",
-   "published": "2025-10-03T07:00:00+00:00",
-   "outlet": "Market Index",
-   "outlet_url": "https://www.marketindex.com.au",
-   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
-   "edition": "AU",
-   "via": "google_news",
-   "google_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWkFrZE9hdFF3U2hfd0h6cXVRbHVWRHRaVXRLSS14U0ktajRIeDNHQzItYUhkOUdTcHQxbmVKTUhLeGQ1bm9VME8yekd4NFBPRDV2el9OeEMxZzVvS284ajhqU1otcjh4UEVXanBPbjN0NkFYV0NLR3dmMjBLTTRpUEVUUWRiWEZ2UWpCSHBmRzQ5MHpEV21tU1NBRnhmU3EtMlFsS2RmNkVVQ2ZJLVE?oc=5"
   },
   {
    "title": "ASX Small Caps Weekly Form Guide - Stockhead",
@@ -1677,9 +1664,9 @@
    "via": "google_news"
   },
   {
-   "title": "UNITH’s AI powered digital human option wins e-lottery contract - smallcaps.com.au",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTEhYakFnaG1Xb2x4MmpLT0JGZWdMa3RVd0FLSE5XRHRXQ1YtTWRnN1FldEM5b3NHVE1iNDlIejQ4TkMtSGVmampIdVVhQWswNnlsMVJnbVIwUmhCcGdBV0g0X01mZW41LWROVFcxTTVLT0xjbXZfY19kMGNzRmdCVnhOSTV6ak9SSTBzMDlOcnlvVEVFZW5MQW5qTQ?oc=5",
-   "published": "2023-07-11T07:00:00+00:00",
+   "title": "Netlinkz secures satellite-based internet deal with Elon Musk’s SpaceX - smallcaps.com.au",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTnNtM3RsbEpheVhKR2pJaUVjcDAyWnZUbjJEWEJPWWtkdnN6dGhVSS05Y294cEdYVXl5ODUwSVoxUkxVNW9TQ3pWTmY0UVBmTjFJend0U3d2c3lpT3k1MmhzUUZSVUVLT3EzVW9QOHlKdFBaVy1sclBDVXZzVEg1TktSb19DVGxyQ054Q1FNankwS0tlUWpPRVR0dkk?oc=5",
+   "published": "2022-11-23T08:00:00+00:00",
    "outlet": "smallcaps.com.au",
    "outlet_url": "https://smallcaps.com.au",
    "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
@@ -1710,16 +1697,6 @@
    "title": "Lunch Wrap: ASX goes full Titanic as miners lead market sell-off - Stockhead",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOTd2WWdNZF9zNXVWY3plWFR4MFFlRy1XNWtDWmMyVzJoempjS2dlUG5XU2Y3S1hOcUZNcjFTTEduQjZ6Q19MM0NmU2h4VkozV0R6b1ROQ1pPRkh3cEpNY1k0WXlUYTNjWFVrM1Vnei05cnhaR0dJOFhiQWJHS2RadHZ0V2FCUzZxd2t5dWNINGczX3RPam9TUQ?oc=5",
    "published": "2026-11-17T08:00:00+00:00",
-   "outlet": "Stockhead",
-   "outlet_url": "https://stockhead.com.au",
-   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
-   "edition": "AU",
-   "via": "google_news"
-  },
-  {
-   "title": "Closing Bell: CSL investors lose lunch (and arvo tea) as energy stocks bolster ASX - Stockhead",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbF9aWTBtZFM5Q0NNRlEyOG1uc3ItZ1JpeERTdy1Fb0hsbXdqVUdrZ2Q4dExKQVJFMWRrQlNIWE9uaEdrT21KS0JFMjBNLWxmMVUyXzI1bWtoMERHeVlPZ3htaVB2UTJ6aDd6SG9mdFBsUUtGMG0telRSOV9oNURUcTVMMHl0VFdjUzUxYUV5MDhtaFVteklLXzFLa0hDSFFtNGhtZVNILUhSVThoQk9TOVZIUUZwYm8?oc=5",
-   "published": "2026-05-11T07:00:00+00:00",
    "outlet": "Stockhead",
    "outlet_url": "https://stockhead.com.au",
    "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
@@ -1777,6 +1754,16 @@
    "via": "google_news"
   },
   {
+   "title": "Lunch Wrap: Pitchforks are out as shareholder unrest adds to the ASX’s Monday blues - Stockhead",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeHY5ZGhSeEtselQzcUtsN1k0dFZTZmdpRE5ROTJXa19uaS1NcFpWM0tBZTNVMk9BckMyNzJHTHdQS3N3b284dEJnMjJsQzh0cm5uN0xEWVdpcVI4dzFYTVBsZWxXZmtQWkw1VW9NS2tCY0daQzdyRlYtbmxOZWRlNnVEbEw2QVRJUHBxd0ZhWjFiYnFHYTFNLVBlSy0yc3JjLTBVN1B2OUx3VDh1Q0JlTXJn?oc=5",
+   "published": "2026-11-16T08:00:00+00:00",
+   "outlet": "Stockhead",
+   "outlet_url": "https://stockhead.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
    "title": "Closing Bell: Wrong way or more wrong way? ASX and miners say yes - Stockhead",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN0Nra0lpdGVXLXI3V01fX3BmRUhqeWpsbi1aajM4eHBWcGliMEdscVkweE5OWWd0UGpmT0M4eHlzcUhlRWlQd2QxaTF2NjJFeGkxWExDakxTVmd4V093UUNLNzFEa0RDWmNlaVJFdVNQN1FLTXM3My01U2lGZ1VEOEFRbjU0MExnbThJdGdsOF9zWDE3LTgtZ3R3?oc=5",
    "published": "2026-11-16T08:00:00+00:00",
@@ -1827,11 +1814,41 @@
    "via": "google_news"
   },
   {
+   "title": "Director Changes | ASX Appointments & Removals - Market Index",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VYTZUa29MRTJaeTdtTnJaVy1UbmFQd25VOE0yNUhIaDgtS0VYc0xwWm9HeXVrZFU0aFRqVWlJMXVHMFBJcUJTT2pvMW9RcVFPd0ZzUGNtMXM1V21uNzctTEdMaw?oc=5",
+   "published": "2021-10-04T07:47:27+00:00",
+   "outlet": "Market Index",
+   "outlet_url": "https://www.marketindex.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Information Technology (ASX Sector) LIVE DATA - Market Index",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BamdsbWpqS2VzWHJZZVFlZHNGd3UxOUgwUF9mVkJXMUswdGh2dUxMSHpEXy1KekpiMnh6V0RDcHhnOW9Edy00QW1ZZU9WZ3A2ZXdRV3gtM0p2Z09nSFJSV05DMko3anhIcTVwN2RqU3FRVGM?oc=5",
+   "published": "2021-03-25T07:10:57+00:00",
+   "outlet": "Market Index",
+   "outlet_url": "https://www.marketindex.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
    "title": "Closing Bell: ASX cops a walloping as inflation fears rise - Stockhead",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNjdLSFlvR3VVdFFvZk84Nzc2OXg4SFRpdFZ6LTVidG1pdndBUEhJWlR1YkxMTnhwT0I0bGQtQkNiYjVXUmZBb3dqTHI5NGhYRkdCZGdPSmRZRkgzb09UeDFrYU84Q0VwTWVFN0doOE5jaGUtaU1nNEk0TjgzUmJaemtDc0dRRmZhYTI0NTE0eWpmZw?oc=5",
    "published": "2026-07-24T07:00:00+00:00",
    "outlet": "Stockhead",
    "outlet_url": "https://stockhead.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Evening Wrap: ASX 200 slides as CSL’s $10 billion wipeout proves “cheap” stocks can get cheaper - Market Index",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMXlBdm01eE1zYWtPTDNZRTREUmFCTTk2QnFPdTF3X1QtdHRETWV0UjZsM0loV2VtZERNcWZRcVd4SzQzaXh6Wk9ZTkRQbnNxWWkyUS1TOERieGlxVFZPVHFVNGJqeWk3TkhlY19lUmZoZ1hhU1Q2a2dod21OTnBVTFpEMjQzLTdxXzVPYTd2RVNsQ1lua3d2bmEtVXBhQkZnZkdnTGlyNmtlUGx6Wmh2eFcyRkdmSk1fRUJnWF8xR2ZUM19z?oc=5",
+   "published": "2026-05-11T07:00:00+00:00",
+   "outlet": "Market Index",
+   "outlet_url": "https://www.marketindex.com.au",
    "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
    "edition": "AU",
    "via": "google_news"
@@ -1847,9 +1864,49 @@
    "via": "google_news"
   },
   {
-   "title": "Closing Bell: ASX lifts as miners lock-in for third day of gains - Stockhead",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWFwMjhuSy1uajJZVFh3RUdDbFNmLXgtcEtnVHoxYmRrbEJGM0ZDaFRKUnJnS3JkcGF6NW5ENGVkRTRRa29KdVdSNl9HY1RGZlVJbHJSLTFjYkxjMng3a253SFNLYXk4Wko5dHM5ZndWZTcwVmJ4MUlpTlZidndNek1UTjZ0WmxxZEx3SG9DLU5UX3BKN1F0ZkdB?oc=5",
-   "published": "2026-07-23T07:00:00+00:00",
+   "title": "Stocks - Stockhead",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1qZ2FxMlItb3MyWU85bkVLenFMM29WUGVnMDFTbzltam1MS2tBN3RMZjZiQ3BrSXBnMUFlcEV5UEp6bnloQU80?oc=5",
+   "published": "2019-12-15T11:35:29+00:00",
+   "outlet": "Stockhead",
+   "outlet_url": "https://stockhead.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Lunch Wrap: ASX in the green but Coles and Catalyst cop a hiding - Stockhead",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM3RKR0xpTjdiOXJIeFJRaE84ZVdCUUF2Nl9iUG5lcjdhU3dxWjBGQTBQbzJxc2Q5WGVLd05rbGd5XzV5YUd4Tm1TaDJVQTlodWNqeDNKU01qd3ZDYk1od1lnRnRXczl3LWRkM3lDaUxjYXNwMWFmRG1HMDRpWXFtU2RuVndkeGJyZnlsNzRoaWtISnBlQUFpb2tn?oc=5",
+   "published": "2026-10-30T07:00:00+00:00",
+   "outlet": "Stockhead",
+   "outlet_url": "https://stockhead.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Companies A–Z - proactiveinvestors.com.au",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NckNwSkJ2TUJob2ZNeGdHMnhPNTgzam00YWNuSkwwQ29PangzdEs3TlR5RkwwRjlScUl6Y1h0TzlTd3U0RlhxQ1BGU1B6OFJUanJKTmJLRTFaYmpD?oc=5",
+   "published": "2018-10-07T09:08:41+00:00",
+   "outlet": "proactiveinvestors.com.au",
+   "outlet_url": "https://www.proactiveinvestors.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "ASX Listed Companies (Full List) - Market Index",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10NDZLSUZNTHdkV3dydVFFZkhPTS1VN2ZKZUV4d2ZZN0Q1VTBUc0o4TU9CbzU2ZkR3VEpnLXM1S0Rpd2ZkMU5Pb3dPQmYwVE1LOHpBdkpGTTB0OHlBMFZIaA?oc=5",
+   "published": "2018-07-02T13:15:46+00:00",
+   "outlet": "Market Index",
+   "outlet_url": "https://www.marketindex.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Lunch Wrap: ASX stays weirdly calm as Fed looms; Washington spooks crypto - Stockhead",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOekZJUkp2QlhMUktQSEMweDRvTC1US1VXSWNtTm41ZkxDRDRkUkFzeTZqOUdUeEoxT1B5UVBvclpsdjdVZkttWEpXOGVTa183Rm5NSHBEZnotZEE3YzJTME9Nb3NJR3BYRC1hcTYtUTlJLTBBa1hCbkI2bEJIaWJYYU0xNDN2dDZ3dG5teVRaWnI4enB2S21vbFBwVXViNWdDRHE0dg?oc=5",
+   "published": "2026-09-16T07:00:00+00:00",
    "outlet": "Stockhead",
    "outlet_url": "https://stockhead.com.au",
    "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
@@ -1867,6 +1924,66 @@
    "via": "google_news"
   },
   {
+   "title": "Lunch Wrap: ASX hit by oil spike and tariff sting - Stockhead",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcnJaWkZQSHNxSTlYSkF4MWhXV3JMTTFfd3BFYlp0THlyVFBXbTlxVzNFZDJIMmJHRF9tNENDX2NWZ0FIOVlwclVpeGpnQ3AtdzJwUkRyQmZ5dWVqak51Nkd4UHFMcWFjMUdDalFiTGE5VXBQLWtuQ0hicmplU09ibFdWNE1YUQ?oc=5",
+   "published": "2026-07-24T07:00:00+00:00",
+   "outlet": "Stockhead",
+   "outlet_url": "https://stockhead.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Lunch Wrap: Tech trade cools off while Opthea plunges - Stockhead",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSWGF1Y3ZqNEZ2azBpSHJ0Rmh5bGdLT1hfNUFqUFBKampaOE5aOW1hcEZuOGRaX0FIemo2TUVYSVVYSEZMbDZQcENFUkVfc0FtWnpIUDgwWnQtNlJsSHpUaHUxZmRaYW9wYzNuVWs2SWVLZF9yU1FpeFM5NTk?oc=5",
+   "published": "2026-06-03T07:00:00+00:00",
+   "outlet": "Stockhead",
+   "outlet_url": "https://stockhead.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Lunch Wrap: Bonds sink their teeth into ASX; Kaoko nearly triples - Stockhead",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdkRaWmUwcDhZcVZ5OF9BdEFxbk9TRl9TbGJXc3YzU2lDSW15dDVNTS1VNEhISTFEeTNwSjFEbm9jUWxzc0V0WEJBc04yeDN0VVAxMFItTmpxUEFDSE5xV1J4X25JM2tSdm9lZm5ReGVsUWZJTlI4SWwxdktickFHUEc4WDZqUWJDYzVuNHJDclg0TjNXaXZ0TW9R?oc=5",
+   "published": "2026-09-02T07:00:00+00:00",
+   "outlet": "Stockhead",
+   "outlet_url": "https://stockhead.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Lunch Wrap: ASX slips into red, but lithium has other ideas - Stockhead",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNDFYcHFwY3o1MXU4UmlzUTZabjVQWmhZcFRFSEstbnRIaTBmX28tbW52bDNzb25mZnBWQ2Q0d0ZkcVFNckZRMDBiM0o3VDdtYW1yS21PZ3k5VUhxdUphMkFVRlJwdnFkSDJGR0hSeUdya3Q3MXdvUXhJQkFSbUhobE43bjEyUFFKTE1iRDJubzdSdw?oc=5",
+   "published": "2026-09-04T07:00:00+00:00",
+   "outlet": "Stockhead",
+   "outlet_url": "https://stockhead.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Closing Bell: ASX roars back to life as bombing in Hormuz pauses - Stockhead",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ2x5clJvcWhabHp3Yy1KMlJja1FuNXlhZGpLM0hhandveGc1cC1BbzlhVEZYdUNRcl9PUTdQVkE2MWp3emtWcWFIeEx3Z210dE1oZ0xaRWpsTXdRemZTN0ZlWWhKYldEakYydnpUVDNlZXlyTDIydVZaMkoySFMzYTRrR09lZWcwQjFMbnFJMkhpMGVJWDlZUl9R?oc=5",
+   "published": "2026-07-27T07:00:00+00:00",
+   "outlet": "Stockhead",
+   "outlet_url": "https://stockhead.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Lunch Wrap: Apple names new CEO as Rio Tinto delivers again - Stockhead",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWVo2Z2J0SVpFY2taMWZfbTlnZnZuWmJLRUZVR2trT1dOOFpEaHVrNzRGTFpPa3VxSDQyMVJhZVNjdGh2TnFyS1hyaTdFYmJyUW92Zk81ZXRzbkhQQkEyTndRYUdua1JNc25sOFhJOXlnYmMyYkQwT01vUVpjRkxLdG9JMmdaWGJxZm5SR0dfY1BNLTg?oc=5",
+   "published": "2026-04-21T07:00:00+00:00",
+   "outlet": "Stockhead",
+   "outlet_url": "https://stockhead.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
    "title": "Closing Bell: Wild scenes as ASX … crawls 0.1pc back into the green - Stockhead",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdjZmcjlvc3RITmExY201YWMyRy1nYXEwY1Z3bjFaUTRmQTZkdWdqZjlMMkFpMi1INXpkMWRsUzBuMjBzNVJfNG1lMmlpcDkzQzJfUHZyRDg3Vk9VdTdTemROWm4yRTJKbm5mdGo1S0M0U1habXVnMGFyUnFxOVNnWFV3YVVUZkJFR2FhTGw0UUJVb0ZBVVItbDdSOA?oc=5",
    "published": "2026-09-14T07:00:00+00:00",
@@ -1877,7 +1994,7 @@
    "via": "google_news"
   }
  ],
- "google_links_resolved": 27,
+ "google_links_resolved": 26,
  "news_bing": [
   {
    "title": "Ion Video Ltd Issues 14.25 Million Performance Rights Expiring 30 November 2031",
@@ -1945,10 +2062,10 @@
    "via": "bing_news"
   },
   {
-   "title": "Ion Video Ltd (LNNTF) Shareholder/Analyst Call Transcript",
-   "link": "https://seekingalpha.com/article/4921730-ion-video-ltd-lnntf-shareholder-analyst-call-transcript",
-   "published": "2026-07-13T23:01:00+00:00",
-   "snippet": "Well, good morning, everyone, and welcome. My name is Anthony Baker. I'm CEO of ION Video. Today, we're hosting this live Q&A to address the many questions we received from shareholders. Joining me ...",
+   "title": "Ion Video",
+   "link": "https://www.businessnews.com.au/Company/Ion-Video",
+   "published": "2026-04-05T01:43:00+00:00",
+   "snippet": "Get notifications in MyBN when activity occurs. Yes. Corporate subscriptions are available for teams and organisations, with discounted rates as user numbers increase. Pricing starts from $1,625 + GST ...",
    "query": "\"ION Video\"",
    "via": "bing_news"
   },
