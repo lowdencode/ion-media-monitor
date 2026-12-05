@@ -1,5 +1,5 @@
 {
- "fetched_at_utc": "2026-12-04T21:32:58+00:00",
+ "fetched_at_utc": "2026-12-05T02:04:33+00:00",
  "melbourne_date": "2026-12-05",
  "price_yahoo": {
   "sessions": [
@@ -947,7 +947,7 @@
     }
    ],
    "price": 7297.07,
-   "market_time_utc": "2026-12-04T21:20+00:00",
+   "market_time_utc": "2026-12-04T21:45+00:00",
    "state": "closed",
    "exchange_tz": "America/New_York",
    "name": "S&P 500"
@@ -1041,7 +1041,7 @@
     }
    ],
    "price": 24186.78,
-   "market_time_utc": "2026-12-04T21:32+00:00",
+   "market_time_utc": "2026-12-04T22:15+00:00",
    "state": "closed",
    "exchange_tz": "America/New_York",
    "name": "Nasdaq"
@@ -1201,9 +1201,9 @@
    "via": "google_news"
   },
   {
-   "title": "Artrya (ASX:AYA) Rallies With AI Coronary Imaging in Focus - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS3p6eFVkMXdnS0t1OTBCMXd2S21kbDFSV2lMQV9TYkdyZGlHT083NzZwZTZwN2F5dTNoVFFOcjBxS181cFZNSXJnNHNwcURoeUpJNWlrRVBlTEh2aXhLOWVXUVhSTW9ydl93VWdQNDBqdUVpN05wRkJWeHJBVGYzVXU0WUJtMkhEY01tV0RoQllNR01ZNW05aWNMNWhaU0RfRGpTN3QwTkRiWE0?oc=5",
-   "published": "2026-12-03T04:12:00+00:00",
+   "title": "What Does 45% Revenue Growth Mean for Acusensus Ltd (ASX:ACE) as AI Road Safety Expands? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYy11NFMxa2Mya1hKd1RZR0hPdlRnMlNkanpPMDhmNlZOOUp1RG9OazRWWkdUQjBzNU82TjAtckNqU00yOUx0NmlMQThueGhxSUhhR0N6WFhUVDNKYUE4TFgtYklBZ0pELTl0RGFHZmNqWUpySlVYQU13MG9EeVJlNXNnbkhNMkQ3WU5LY3NSbUE3SDF6TTBqdWxoQkpQTWJaZHZWd2dJN05pTkJ4U0lrMjNCNm9rcnNpblpLRldBb2dkVlg4U1haUlZZb0RDOXBZ?oc=5",
+   "published": "2026-12-02T11:14:00+00:00",
    "outlet": "Kalkine",
    "outlet_url": "https://kalkine.com.au",
    "query": "\"ION Video\"",
@@ -1221,9 +1221,9 @@
    "via": "google_news"
   },
   {
-   "title": "What Does 45% Revenue Growth Mean for Acusensus Ltd (ASX:ACE) as AI Road Safety Expands? - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYy11NFMxa2Mya1hKd1RZR0hPdlRnMlNkanpPMDhmNlZOOUp1RG9OazRWWkdUQjBzNU82TjAtckNqU00yOUx0NmlMQThueGhxSUhhR0N6WFhUVDNKYUE4TFgtYklBZ0pELTl0RGFHZmNqWUpySlVYQU13MG9EeVJlNXNnbkhNMkQ3WU5LY3NSbUE3SDF6TTBqdWxoQkpQTWJaZHZWd2dJN05pTkJ4U0lrMjNCNm9rcnNpblpLRldBb2dkVlg4U1haUlZZb0RDOXBZ?oc=5",
-   "published": "2026-12-02T11:14:00+00:00",
+   "title": "SCX.ai Holdings (ASX:SCX) Shares Rise as Second Inference Node Moves Towards Deployment - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOazBKekhXdmhUNk9lNkVCRVppbmpBSUdzaXRXRGJCTVNoRjFtRC05V1NKNUItbDhKSUVuSmJzLVBqNEw4bXBlZUJIRzF5cDVnYjBHNDEtYVIyeFh0ckRvV3ptY2xyeVN0enE3TjlFQ2J3ZXpyT3V4TGpXU09PMkI2WG5NbktRNTgySVlsZUJ5WUR5OFg0cTFzakd0NDFOVGdQLU9pRS0wcllhVTBxbWROZEwxQ1cxMmNWWFJVbXNjYlhrR2tzak42VzUyTWpnbDRC?oc=5",
+   "published": "2026-12-02T04:48:00+00:00",
    "outlet": "Kalkine",
    "outlet_url": "https://kalkine.com.au",
    "query": "\"ION Video\"",
@@ -1234,16 +1234,6 @@
    "title": "Unith (ASX:UNT): How the Proposed ServiceHighway Acquisition Could Extend Its AI Platform - Kalkine",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYjRtYzhwVEVGTWVRQW95Zi1mc3ZNNzB5eVllZ3dVcWp6ZFJQdXUwSkgySWVzWmc5ajhveE1FZTlwT0tacXdaTzJ0TEVKeWM2U0xzS3J3MzA0NlpPZV9jczBuaWM1NnNWSllYY3hZQnZTemM5ZHNVMTd6WmMyem1DUkNNVDBoTkVOU2xpMUxpVjNPSW9nUlk5SWVwUDJhRXhoWUJ1XzZnMV9kaXVpVEtIaDZaZjlmWDByV2pQcFo3bzRwLVQxWnFlTDlkdk9ROTNGZXkw?oc=5",
    "published": "2026-12-02T12:40:00+00:00",
-   "outlet": "Kalkine",
-   "outlet_url": "https://kalkine.com.au",
-   "query": "\"ION Video\"",
-   "edition": "AU",
-   "via": "google_news"
-  },
-  {
-   "title": "SCX.ai Holdings (ASX:SCX) Shares Rise as Second Inference Node Moves Towards Deployment - Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOazBKekhXdmhUNk9lNkVCRVppbmpBSUdzaXRXRGJCTVNoRjFtRC05V1NKNUItbDhKSUVuSmJzLVBqNEw4bXBlZUJIRzF5cDVnYjBHNDEtYVIyeFh0ckRvV3ptY2xyeVN0enE3TjlFQ2J3ZXpyT3V4TGpXU09PMkI2WG5NbktRNTgySVlsZUJ5WUR5OFg0cTFzakd0NDFOVGdQLU9pRS0wcllhVTBxbWROZEwxQ1cxMmNWWFJVbXNjYlhrR2tzak42VzUyTWpnbDRC?oc=5",
-   "published": "2026-12-02T04:48:00+00:00",
    "outlet": "Kalkine",
    "outlet_url": "https://kalkine.com.au",
    "query": "\"ION Video\"",
@@ -1310,16 +1300,6 @@
    "published": "2026-12-01T19:45:44+00:00",
    "outlet": "Stockhead",
    "outlet_url": "https://stockhead.com.au",
-   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
-   "edition": "AU",
-   "via": "google_news"
-  },
-  {
-   "title": "ASX Listed Companies (Full List) - Market Index",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10NDZLSUZNTHdkV3dydVFFZkhPTS1VN2ZKZUV4d2ZZN0Q1VTBUc0o4TU9CbzU2ZkR3VEpnLXM1S0Rpd2ZkMU5Pb3dPQmYwVE1LOHpBdkpGTTB0OHlBMFZIaA?oc=5",
-   "published": "2018-07-02T13:15:46+00:00",
-   "outlet": "Market Index",
-   "outlet_url": "https://www.marketindex.com.au",
    "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
    "edition": "AU",
    "via": "google_news"
@@ -1517,6 +1497,17 @@
    "edition": "AU",
    "via": "google_news",
    "google_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PUVlsQmQyc2lrZlBZdUdjZW9weGhpaDNnOGxNLWZ5c2JJZ3JSU01VcW95dE52Z09TR2RMS29YTEhqMW1ILV9pYV9ZQTBjMzF0NTZOOFJ3?oc=5"
+  },
+  {
+   "title": "IOV:ASX Announcement - ION Strengthens Board of Directors - 04 Feb 2026 - Market Index",
+   "link": "https://www.marketindex.com.au/asx/iov/announcements/ion-strengthens-board-of-directors-6A1310470",
+   "published": "2026-02-04T08:00:00+00:00",
+   "outlet": "Market Index",
+   "outlet_url": "https://www.marketindex.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news",
+   "google_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRm1QXzJscXVuNWtDM3N2eWhGd2xMdXNJVV9WeHZEd0JXRHR4V3BjcjduVDFhOGdiZ0piNDdGaHVSTUFJcTlmaFFDNnR6RHFUZ2FtbXlNQlpucV9md0ZWcG5PckQ4LW54dXc0SEFBRnVORHZHcHVVT0c2bkV6aFRtc2R3NTh3QWhvUzlQVFAyLXE0MEZEN2xmVXVRYmFRUQ?oc=5"
   },
   {
    "title": "Criterion: The ASX minnow with a solution for on-the-nose ‘Big DC’ - Stockhead",
@@ -1953,7 +1944,7 @@
    "via": "google_news"
   }
  ],
- "google_links_resolved": 23,
+ "google_links_resolved": 24,
  "news_bing": [
   {
    "title": "Ion Video explains the future of AI-powered content - ICYMI",
@@ -1990,8 +1981,8 @@
   },
   {
    "title": "ION Video resets strategy, cuts liabilities and pushes towards AI commercialisation",
-   "link": "https://au.finance.yahoo.com/news/ion-video-resets-strategy-cuts-001900174.html",
-   "published": "2026-02-26T16:19:00+00:00",
+   "link": "https://www.proactiveinvestors.com.au/companies/news/1088040/ion-video-resets-strategy-cuts-liabilities-and-pushes-towards-ai-commercialisation-1088040.html",
+   "published": "2026-02-27T03:19:00+00:00",
    "snippet": "Ion Video Ltd (ASX:IOV) has detailed a sweeping strategic reset in its CEO half-year report, repositioning the company as enabling infrastructure that makes video programmable for artificial ...",
    "query": "\"ION Video\"",
    "via": "bing_news"
@@ -2005,6 +1996,14 @@
    "via": "bing_news"
   },
   {
+   "title": "ION Video clears debt after converting $2.65 million in notes",
+   "link": "https://au.finance.yahoo.com/news/ion-video-clears-debt-converting-014500133.html",
+   "published": "2026-05-18T18:45:00+00:00",
+   "snippet": "Ion Video Ltd (ASX:IOV) has eliminated all outstanding debt after exercising its right to convert the remaining $2.65 million in convertible notes into fully paid shares. The conversion, completed at ...",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
    "title": "ION Video Limited Announces Management Changes",
    "link": "https://www.marketscreener.com/news/ion-video-limited-announces-management-changes-ce785ed3df8ef621",
    "published": "2026-11-15T14:52:00+00:00",
@@ -2013,18 +2012,18 @@
    "via": "bing_news"
   },
   {
-   "title": "Ion Video Ltd (LNNTF) Shareholder/Analyst Call Transcript",
-   "link": "https://seekingalpha.com/article/4921730-ion-video-ltd-lnntf-shareholder-analyst-call-transcript",
-   "published": "2026-07-13T23:01:00+00:00",
-   "snippet": "Well, good morning, everyone, and welcome. My name is Anthony Baker. I'm CEO of ION Video. Today, we're hosting this live Q&A to address the many questions we received from shareholders. Joining me ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
    "title": "Ion Video Stock Price History",
    "link": "https://www.investing.com/equities/firestrike-resources-ltd-historical-data",
    "published": "2026-11-02T16:00:00+00:00",
    "snippet": "The average daily trading volume for Ion Video (IOV) is 77,863. The opening price for Ion Video today was 0.755.",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Ion Video",
+   "link": "https://www.businessnews.com.au/Company/Ion-Video",
+   "published": "2026-04-05T01:43:00+00:00",
+   "snippet": "Get notifications in MyBN when activity occurs. Yes. Corporate subscriptions are available for teams and organisations, with discounted rates as user numbers increase. Pricing starts from $1,625 + GST ...",
    "query": "\"ION Video\"",
    "via": "bing_news"
   },
@@ -2091,11 +2090,9 @@
   "Morningstar": {
    "url": "https://www.morningstar.com.au/investments/security/asx/IOV",
    "status": 200,
-   "text_len": 3761,
-   "title": "Ion Video Ltd (asx:IOV) Share Price | Morningstar",
-   "snippets": [
-    "unlikely to create any value Value largely unchanged despite proposed split. Nathan Zaia | 03 December 2026 stocks Markets brief: Are memory stocks a buy after their big selloff? Plus: Equal-weighted indexes have their time in the sun, and jobs data on is deck. Tom Lauricella | 02 December 2026 stocks ASX utility share overvalued after strong rally Strong growth outlook already priced in. Adrian A"
-   ],
+   "text_len": 1384,
+   "title": "Morningstar Australia",
+   "snippets": [],
    "data_hits": []
   },
   "Market Index": {
