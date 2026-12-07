@@ -1,5 +1,5 @@
 {
- "fetched_at_utc": "2026-12-07T01:29:27+00:00",
+ "fetched_at_utc": "2026-12-07T01:50:12+00:00",
  "melbourne_date": "2026-12-07",
  "price_yahoo": {
   "sessions": [
@@ -527,14 +527,14 @@
     "date": "2026-12-07",
     "open": 0.7450000047683716,
     "high": 0.7599999904632568,
-    "low": 0.7400000095367432,
-    "close": 0.74,
-    "volume": 26097
+    "low": 0.7200000286102295,
+    "close": 0.72,
+    "volume": 26703
    }
   ],
   "meta": {
-   "regularMarketPrice": 0.74,
-   "regularMarketTime": 1796605181,
+   "regularMarketPrice": 0.72,
+   "regularMarketTime": 1796606511,
    "previousClose": null,
    "chartPreviousClose": 0.38,
    "fiftyTwoWeekHigh": 0.985,
@@ -629,11 +629,11 @@
     },
     {
      "date": "2026-12-07",
-     "close": 9165.1
+     "close": 9157.5
     }
    ],
-   "price": 9165.1,
-   "market_time_utc": "2026-12-07T01:09+00:00",
+   "price": 9157.5,
+   "market_time_utc": "2026-12-07T01:29+00:00",
    "state": "open",
    "exchange_tz": "Australia/Sydney",
    "name": "ASX 200"
@@ -723,11 +723,11 @@
     },
     {
      "date": "2026-12-07",
-     "close": 1911.5
+     "close": 1915.9
     }
    ],
-   "price": 1911.5,
-   "market_time_utc": "2026-12-07T01:09+00:00",
+   "price": 1915.9,
+   "market_time_utc": "2026-12-07T01:29+00:00",
    "state": "open",
    "exchange_tz": "Australia/Sydney",
    "name": "ASX tech"
@@ -817,11 +817,11 @@
     },
     {
      "date": "2026-12-07",
-     "close": 3199.3
+     "close": 3203.1
     }
    ],
-   "price": 3199.3,
-   "market_time_utc": "2026-12-07T01:09+00:00",
+   "price": 3203.1,
+   "market_time_utc": "2026-12-07T01:29+00:00",
    "state": "open",
    "exchange_tz": "Australia/Sydney",
    "name": "Small Ords"
@@ -1020,14 +1020,14 @@
   "displayName": "ION VIDEO LTD",
   "priceAsk": 0.75,
   "priceBid": 0.715,
-  "priceChange": 0.015000000000000013,
-  "priceChangePercent": 2.0689655172413812,
-  "priceLast": 0.74,
+  "priceChange": -0.0050000000000000044,
+  "priceChangePercent": -0.6896551724137937,
+  "priceLast": 0.72,
   "sector": "Information Technology",
   "industryGroup": "Software & Services",
   "securityType": 1,
   "symbol": "IOV",
-  "volume": 26097,
+  "volume": 26703,
   "xid": "35079877",
   "marketCap": 102567464,
   "statusCode": "RE"
@@ -1038,7 +1038,7 @@
   "priceBid": 0.715,
   "priceClose": 0.725,
   "priceDayHigh": 0.76,
-  "priceDayLow": 0.74,
+  "priceDayLow": 0.72,
   "priceFiftyTwoWeekHigh": 0.985,
   "priceFiftyTwoWeekLow": 0.1,
   "volumeAverage": 86597.011628,
@@ -1951,18 +1951,18 @@
    "via": "bing_news"
   },
   {
-   "title": "Ion Video",
-   "link": "https://www.businessnews.com.au/Company/Ion-Video",
-   "published": "2026-04-05T01:43:00+00:00",
-   "snippet": "Get notifications in MyBN when activity occurs. Yes. Corporate subscriptions are available for teams and organisations, with discounted rates as user numbers increase. Pricing starts from $1,625 + GST ...",
+   "title": "Ion Video Ltd (LNNTF) Shareholder/Analyst Call Transcript",
+   "link": "https://seekingalpha.com/article/4921730-ion-video-ltd-lnntf-shareholder-analyst-call-transcript",
+   "published": "2026-07-14T00:00:00+00:00",
+   "snippet": "Well, good morning, everyone, and welcome. My name is Anthony Baker. I'm CEO of ION Video. Today, we're hosting this live Q&A to address the many questions we received from shareholders. Joining me ...",
    "query": "\"ION Video\"",
    "via": "bing_news"
   },
   {
-   "title": "Ion Video (IOV) Stock Split History",
-   "link": "https://www.investing.com/equities/firestrike-resources-ltd-historical-data-splits",
-   "published": "2026-01-19T16:00:00+00:00",
-   "snippet": "Explore the full Ion Video stock split history. Explore the IOV stock split dates, split ratios, and view how many times Ion Video has split its shares.",
+   "title": "Ion Video Stock Price History",
+   "link": "https://www.investing.com/equities/firestrike-resources-ltd-historical-data",
+   "published": "2026-11-03T16:00:00+00:00",
+   "snippet": "The average daily trading volume for Ion Video (IOV) is 77,863. The opening price for Ion Video today was 0.755.",
    "query": "\"ION Video\"",
    "via": "bing_news"
   },
@@ -1983,10 +1983,10 @@
    "via": "bing_news"
   },
   {
-   "title": "This company has almost no revenue. So why are its shares up nearly 10X?",
-   "link": "https://www.msn.com/en-au/lifestyle/misc/this-company-has-almost-no-revenue-so-why-are-its-shares-up-nearly-10x/ar-AA2hAndc",
+   "title": "This company has almost no revenue. So why are its shares up nearly 10 times?",
+   "link": "https://www.fool.com.au/2026/11/17/this-company-has-almost-no-revenue-so-why-are-its-shares-up-nearly-10x/",
    "published": "2026-11-17T04:43:00+00:00",
-   "snippet": "A collaboration with Amazon has investors interested. The post This company has almost no revenue. So why are its shares up nearly 10X? appeared first on The Motley Fool Australia.",
+   "snippet": "Ion Video Ltd (ASX: IOV) shares are up almost 10 times over the past year as the company validates its groundbreaking video technology.",
    "query": "\"Ion Video\" ASX shares",
    "via": "bing_news"
   }
@@ -2028,7 +2028,7 @@
   "Morningstar": {
    "url": "https://www.morningstar.com.au/investments/security/asx/IOV",
    "status": 200,
-   "text_len": 3694,
+   "text_len": 3696,
    "title": "Ion Video Ltd (asx:IOV) Share Price | Morningstar",
    "snippets": [],
    "data_hits": []
@@ -2040,8 +2040,8 @@
    "title": "Ion Video Ltd (ASX:IOV) Share Price - Market Index",
    "snippets": [
     "Sound Commodities Iron Ore Crude Oil Gold Silver Copper Lithium Uranium Popular Pages List of ASX Companies Highest Dividend Yield Upcoming Dividends Broker Consensus ASX Announcements Director Transactions ASX Sectors ASX ETFs ASX Short Sale Data TMX Funds Australian Dollar Plans & Portfolios ASX Top 5 Portfolio Stock Scores Free & Supporter Plans Ion Video Ltd (IOV) HALTED SUSPENDED ___ : ___ · ",
-    "T). More about TMX Live pricing. OK, got it 0.00 0.00 ( 0.00 ) VOLUME DIV YIELD PE RATIO 1 YR RETURN 52 WEEK RANGE 1 YR RETURN Key Information SECTOR RANK 67 of 255 ASX RANK 992 of 2,358 Overview Financials Stock Scores NEW News Announcements Overview Financials Stock Scores NEW News Announcements IOV ASX Chart Snapshot Ion Video Ltd (IOV, formerly Linius Technologies Limited) is into technology b",
-    "1 Week 1 Month 2026 YTD 1 Year vs Sector (1yr) - vs ASX 200 (1yr) +263.97% Size Market Cap Excludes mandatory escrowed shares and foreign shares. ASX Rank 992 of 2,358 Sector Rank 67 of 255 Key Fundamentals Shares Issued Sector Technology Similar Companies - EPS -$0.051 DPS $0.00 Book Value Per Share $0.006 Broker Consensus IOV is not covered by a major broker, or data from most recent compilation",
+    "T). More about TMX Live pricing. OK, got it 0.00 0.00 ( 0.00 ) VOLUME DIV YIELD PE RATIO 1 YR RETURN 52 WEEK RANGE 1 YR RETURN Key Information SECTOR RANK 68 of 255 ASX RANK 995 of 2,358 Overview Financials Stock Scores NEW News Announcements Overview Financials Stock Scores NEW News Announcements IOV ASX Chart Snapshot Ion Video Ltd (IOV, formerly Linius Technologies Limited) is into technology b",
+    "1 Week 1 Month 2026 YTD 1 Year vs Sector (1yr) - vs ASX 200 (1yr) +253.98% Size Market Cap Excludes mandatory escrowed shares and foreign shares. ASX Rank 995 of 2,358 Sector Rank 68 of 255 Key Fundamentals Shares Issued Sector Technology Similar Companies - EPS -$0.051 DPS $0.00 Book Value Per Share $0.006 Broker Consensus IOV is not covered by a major broker, or data from most recent compilation",
     " Holder Notices Company Administration Non-Procedural Admission to Official List AGMs ASX Queries Capital Raises & Escrow Director Transactions Share Buy-Backs Trading Halts Price Sensitive only << < 1 2 3 4 5 > >> Corporate Overview Corporate Details Head Office Melbourne VIC 3000 Website www.ion.video Registry Automic Group Auditor William Buck Date Listed 26 Jul 2011 Upcoming Calendar (Forecast",
     "o the ASX within 5 business days. See Director Transactions for all ASX companies. Date Director Type Amount Price Value Notes 14/09/26 Anthony Baker Sell +1,000,000 $0.395 ($395,000) As advised by the company 14/09/26 Brent Jones Sell +1,000,000 $0.395 ($395,000) As advised by the company 03/08/26 Brent Jones Issued 186,666 $0.40 $74,666 Exercise of options 03/08/26 Brent Jones Exercise 186,666 $",
     " $0.365 $64,360 Off-market transfer 21/05/26 Anthony Baker Exercise 1,127,419 $1.22 $1,374,622 Conversion of convertible notes 21/05/26 Anthony Baker Buy +13,746,221 $0.10 $1,374,622 Conversion of convertible notes 21/05/26 Brent Jones Transfer 246,000 $0.365 $89,790 Off-market transfer 21/05/26 Brent Jones Buy +11,586,677 $0.153 $1,768,308 Conversion of convertible notes 21/05/26 Brent Jones Exer",
