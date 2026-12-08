@@ -1,5 +1,5 @@
 {
- "fetched_at_utc": "2026-12-08T06:33:04+00:00",
+ "fetched_at_utc": "2026-12-08T06:43:57+00:00",
  "melbourne_date": "2026-12-08",
  "price_yahoo": {
   "sessions": [
@@ -1051,7 +1051,7 @@
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 101.7965,
+  "enterprisevalue": 97.55238,
   "totalAssets": 1.3957,
   "totalLiabilities": 0.54195,
   "opCashFlowRevTTM": -954.2725,
@@ -1687,16 +1687,6 @@
    "via": "google_news"
   },
   {
-   "title": "ASX Monthly Winners: Australian market weathers November’s twists and turns - Stockhead",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWEtvNEdtMUhqODh2SWJBX0MzT3hEcWUtT1J1Qnk4MDByamhINFJiYXYyREFnb3lGUmFyZml1eGpQeWQ4UjlnR05NZWZPRjFGam9nT1MyaTdGcjNBM2F5MzdMMVZpR2VmYVJ4aVNodHgwQ3BfbzhFeHVZZ3lMS0tEOEQweEtvRzRtdjVCMFozQThUX2FfZVRNdzRBUHcySGdtcHg5cHlVRQ?oc=5",
-   "published": "2026-12-01T19:45:44+00:00",
-   "outlet": "Stockhead",
-   "outlet_url": "https://stockhead.com.au",
-   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
-   "edition": "AU",
-   "via": "google_news"
-  },
-  {
    "title": "Closing Bell: ASX escapes Monday’s hole with miners on shovel duty - Stockhead",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSXpaNERRVmFVaS1iYWt2R2FRUTNPcDhETlRfekljak9aclkyWHB4QnlFLXd6UkpTMFpKZkx2OEgwZHZkQ3A3RVdrMjk3VVpVNTJmSnZRNzB1MTJhX1RZVW9VMHJUN0l0QnRCVWZCTlg3dnl3enhsWnNkcElIc2hGVjFuSkFlVDB3aV9GWkdpcWc5UktlUl9iS1VVbw?oc=5",
    "published": "2026-10-26T07:00:00+00:00",
@@ -1750,6 +1740,16 @@
    "title": "ASX Monthly Winners: ASX climbs 1.15pc in May as materials sector surges 10.51pc - Stockhead",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZW5oNWxVVmhMTlVKSWRSbzd0N2NEVXRpMC1kYTNqVktMcmtNTlc4eXBudUFESVJVcW5YLXpEbHU1OC1wWFh0MWtycnl1aXNYbVM4bFhzRlRpN1RGMW81UzF5YmlFeS1qTFZ5ckZocnJIVjJZNUlTZW5OTnVkMHUycW43U1dZeGQyYXUxaDA2WUFNOVczdDJDdlc1XzdCQ2RFVGwwZndFVkVSUQ?oc=5",
    "published": "2026-06-02T07:00:00+00:00",
+   "outlet": "Stockhead",
+   "outlet_url": "https://stockhead.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "ASX Monthly Winners: Australian market weathers November’s twists and turns - Stockhead",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWEtvNEdtMUhqODh2SWJBX0MzT3hEcWUtT1J1Qnk4MDByamhINFJiYXYyREFnb3lGUmFyZml1eGpQeWQ4UjlnR05NZWZPRjFGam9nT1MyaTdGcjNBM2F5MzdMMVZpR2VmYVJ4aVNodHgwQ3BfbzhFeHVZZ3lMS0tEOEQweEtvRzRtdjVCMFozQThUX2FfZVRNdzRBUHcySGdtcHg5cHlVRQ?oc=5",
+   "published": "2026-12-01T19:45:44+00:00",
    "outlet": "Stockhead",
    "outlet_url": "https://stockhead.com.au",
    "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
@@ -1920,18 +1920,18 @@
  "google_links_resolved": 24,
  "news_bing": [
   {
-   "title": "Ion Video restructures video to enable AI to supercharge its use",
-   "link": "https://itwire.com/business-it-news/data/ion-video-restructures-video-to-enable-ai-to-supercharge-its-use/",
-   "published": "2026-03-18T06:10:00+00:00",
-   "snippet": "Melbourne tech company Ion Video says it has solved one of the biggest structural limitations of the internet: video’s incompatibility with AI. The issue for AI is that it can analyse a video and ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
    "title": "Ion Video explains the future of AI-powered content - ICYMI",
    "link": "https://www.proactiveinvestors.com.au/companies/news/1092730/ion-video-explains-the-future-of-ai-powered-content-icymi-1092730.html",
    "published": "2026-05-21T19:15:00+00:00",
    "snippet": "Ion Video Ltd (ASX:IOV) earlier this week outlined how its patented programmable video technology could position the company at the centre of the next wave of AI-driven media transformation, with ...",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Ion Video restructures video to enable AI to supercharge its use",
+   "link": "https://itwire.com/business-it-news/data/ion-video-restructures-video-to-enable-ai-to-supercharge-its-use/",
+   "published": "2026-03-18T06:10:00+00:00",
+   "snippet": "Melbourne tech company Ion Video says it has solved one of the biggest structural limitations of the internet: video’s incompatibility with AI. The issue for AI is that it can analyse a video and ...",
    "query": "\"ION Video\"",
    "via": "bing_news"
   },
@@ -1960,14 +1960,6 @@
    "via": "bing_news"
   },
   {
-   "title": "Ion Video Plans Equity Placement and Option Issue on ASX",
-   "link": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/4646706/ion-video-plans-equity-placement-and-option-issue-on-asx/",
-   "published": "2026-09-16T17:06:00+00:00",
-   "snippet": "An announcement from Ion Video ( (AU:IOV)) is now available. Ion Video Ltd, an ASX-listed video and media technology company trading under the ticker IOV, participates actively in Australia’s public ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
    "title": "ION Video clears debt after converting $2.65 million in notes",
    "link": "https://au.finance.yahoo.com/news/ion-video-clears-debt-converting-014500133.html",
    "published": "2026-05-18T18:45:00+00:00",
@@ -1976,10 +1968,18 @@
    "via": "bing_news"
   },
   {
-   "title": "Ion Video (IOV) Stock Split History",
-   "link": "https://www.investing.com/equities/firestrike-resources-ltd-historical-data-splits",
-   "published": "2026-01-19T16:00:00+00:00",
-   "snippet": "Explore the full Ion Video stock split history. Explore the IOV stock split dates, split ratios, and view how many times Ion Video has split its shares.",
+   "title": "Ion Video Plans Equity Placement and Option Issue on ASX",
+   "link": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/4646706/ion-video-plans-equity-placement-and-option-issue-on-asx/",
+   "published": "2026-09-16T17:06:00+00:00",
+   "snippet": "An announcement from Ion Video ( (AU:IOV)) is now available. Ion Video Ltd, an ASX-listed video and media technology company trading under the ticker IOV, participates actively in Australia’s public ...",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Ion Video",
+   "link": "https://www.businessnews.com.au/Company/Ion-Video",
+   "published": "2026-04-05T01:43:00+00:00",
+   "snippet": "Get notifications in MyBN when activity occurs. Yes. Corporate subscriptions are available for teams and organisations, with discounted rates as user numbers increase. Pricing starts from $1,625 + GST ...",
    "query": "\"ION Video\"",
    "via": "bing_news"
   },
@@ -2062,7 +2062,7 @@
   "Morningstar": {
    "url": "https://www.morningstar.com.au/investments/security/asx/IOV",
    "status": 200,
-   "text_len": 3817,
+   "text_len": 3820,
    "title": "Ion Video Ltd (asx:IOV) Share Price | Morningstar",
    "snippets": [],
    "data_hits": []
