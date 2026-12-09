@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-09T04:43:01+00:00",
- "melbourne_date": "2026-12-09",
+ "fetched_at_utc": "2026-12-09T19:51:27+00:00",
+ "melbourne_date": "2026-12-10",
  "price_yahoo": {
   "sessions": [
    {
@@ -530,6 +530,14 @@
     "low": 0.6800000071525574,
     "close": 0.7,
     "volume": 16863
+   },
+   {
+    "date": "2026-12-09",
+    "open": 0.7099999785423279,
+    "high": 0.7250000238418579,
+    "low": 0.6800000071525574,
+    "close": 0.7,
+    "volume": 16863
    }
   ],
   "meta": {
@@ -637,12 +645,12 @@
     },
     {
      "date": "2026-12-09",
-     "close": 9094.8
+     "close": 9084.4
     }
    ],
-   "price": 9094.8,
-   "market_time_utc": "2026-12-09T04:22+00:00",
-   "state": "open",
+   "price": 9084.4,
+   "market_time_utc": "2026-12-09T06:14+00:00",
+   "state": "closed",
    "exchange_tz": "Australia/Sydney",
    "name": "ASX 200"
   },
@@ -739,12 +747,12 @@
     },
     {
      "date": "2026-12-09",
-     "close": 1902.6
+     "close": 1896.1
     }
    ],
-   "price": 1902.6,
-   "market_time_utc": "2026-12-09T04:22+00:00",
-   "state": "open",
+   "price": 1896.1,
+   "market_time_utc": "2026-12-09T06:14+00:00",
+   "state": "closed",
    "exchange_tz": "Australia/Sydney",
    "name": "ASX tech"
   },
@@ -841,12 +849,12 @@
     },
     {
      "date": "2026-12-09",
-     "close": 3205.5
+     "close": 3195.3
     }
    ],
-   "price": 3205.5,
-   "market_time_utc": "2026-12-09T04:22+00:00",
-   "state": "open",
+   "price": 3195.3,
+   "market_time_utc": "2026-12-09T06:14+00:00",
+   "state": "closed",
    "exchange_tz": "Australia/Sydney",
    "name": "Small Ords"
   },
@@ -936,11 +944,15 @@
     {
      "date": "2026-12-08",
      "close": 7257.08
+    },
+    {
+     "date": "2026-12-09",
+     "close": 7202.89
     }
    ],
-   "price": 7257.08,
-   "market_time_utc": "2026-12-08T21:27+00:00",
-   "state": "closed",
+   "price": 7202.89,
+   "market_time_utc": "2026-12-09T19:51+00:00",
+   "state": "open",
    "exchange_tz": "America/New_York",
    "name": "S&P 500"
   },
@@ -1030,11 +1042,15 @@
     {
      "date": "2026-12-08",
      "close": 24026.11
+    },
+    {
+     "date": "2026-12-09",
+     "close": 23864.9
     }
    ],
-   "price": 24026.105,
-   "market_time_utc": "2026-12-08T22:15+00:00",
-   "state": "closed",
+   "price": 23864.898,
+   "market_time_utc": "2026-12-09T19:51+00:00",
+   "state": "open",
    "exchange_tz": "America/New_York",
    "name": "Nasdaq"
   }
@@ -1042,7 +1058,7 @@
  "asx_header": {
   "dateListed": "2011-07-26",
   "displayName": "ION VIDEO LTD",
-  "priceAsk": 0.72,
+  "priceAsk": 0.725,
   "priceBid": 0.67,
   "priceChange": 0.015000000000000013,
   "priceChangePercent": 2.189781021897812,
@@ -1058,20 +1074,20 @@
  },
  "asx_key_stats": {
   "isin": "AU0000440992",
-  "priceAsk": 0.72,
+  "priceAsk": 0.725,
   "priceBid": 0.67,
   "priceClose": 0.685,
   "priceDayHigh": 0.725,
   "priceDayLow": 0.68,
   "priceFiftyTwoWeekHigh": 0.985,
   "priceFiftyTwoWeekLow": 0.1,
-  "volumeAverage": 85600.162791,
+  "volumeAverage": 84615.790698,
   "cashFlow": -3.2096,
   "earningsPerShare": -0.05489,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 97.55238,
+  "enterprisevalue": 96.13766,
   "totalAssets": 1.3957,
   "totalLiabilities": 0.54195,
   "opCashFlowRevTTM": -954.2725,
@@ -1152,14 +1168,6 @@
  "news_google": null,
  "news_bing": [
   {
-   "title": "Ion Video explains the future of AI-powered content - ICYMI",
-   "link": "https://www.proactiveinvestors.com.au/companies/news/1092730/ion-video-explains-the-future-of-ai-powered-content-icymi-1092730.html",
-   "published": "2026-05-21T19:15:00+00:00",
-   "snippet": "Ion Video Ltd (ASX:IOV) earlier this week outlined how its patented programmable video technology could position the company at the centre of the next wave of AI-driven media transformation, with ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
    "title": "Ion Video restructures video to enable AI to supercharge its use",
    "link": "https://itwire.com/business-it-news/data/ion-video-restructures-video-to-enable-ai-to-supercharge-its-use/",
    "published": "2026-03-18T06:10:00+00:00",
@@ -1168,18 +1176,10 @@
    "via": "bing_news"
   },
   {
-   "title": "ION Video resets strategy, cuts liabilities and pushes towards AI commercialisation",
-   "link": "https://www.proactiveinvestors.com.au/companies/news/1088040/ion-video-resets-strategy-cuts-liabilities-and-pushes-towards-ai-commercialisation-1088040.html",
-   "published": "2026-02-27T03:19:00+00:00",
-   "snippet": "Ion Video Ltd (ASX:IOV) has detailed a sweeping strategic reset in its CEO half-year report, repositioning the company as enabling infrastructure that makes video programmable for artificial ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
-   "title": "Ion Video Ltd Issues 14.25 Million Performance Rights Expiring 30 November 2031",
-   "link": "https://kalkine.com.au/news/announcements/ion-video-ltd-issues-1425-million-performance-rights-expiring-30-november-2031",
-   "published": "2026-12-03T07:58:00+00:00",
-   "snippet": "Ion Video Ltd (ASX:IOV) has issued 14,250,000 unquoted performance rights expiring 30 November 2031, with the securities issued on 30 November 2026 and the notification lodged with ASX on .",
+   "title": "Ion Video explains the future of AI-powered content - ICYMI",
+   "link": "https://www.proactiveinvestors.com.au/companies/news/1092730/ion-video-explains-the-future-of-ai-powered-content-icymi-1092730.html",
+   "published": "2026-05-21T19:15:00+00:00",
+   "snippet": "Ion Video Ltd (ASX:IOV) earlier this week outlined how its patented programmable video technology could position the company at the centre of the next wave of AI-driven media transformation, with ...",
    "query": "\"ION Video\"",
    "via": "bing_news"
   },
@@ -1188,6 +1188,14 @@
    "link": "https://au.finance.yahoo.com/news/ion-video-clears-debt-converting-014500133.html",
    "published": "2026-05-18T18:45:00+00:00",
    "snippet": "Ion Video Ltd (ASX:IOV) has eliminated all outstanding debt after exercising its right to convert the remaining $2.65 million in convertible notes into fully paid shares. The conversion, completed at ...",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "ION Video resets strategy, cuts liabilities and pushes towards AI commercialisation",
+   "link": "https://au.finance.yahoo.com/news/ion-video-resets-strategy-cuts-001900174.html",
+   "published": "2026-02-26T16:19:00+00:00",
+   "snippet": "Ion Video Ltd (ASX:IOV) has detailed a sweeping strategic reset in its CEO half-year report, repositioning the company as enabling infrastructure that makes video programmable for artificial ...",
    "query": "\"ION Video\"",
    "via": "bing_news"
   },
@@ -1212,6 +1220,22 @@
    "link": "https://www.investing.com/equities/firestrike-resources-ltd-historical-data",
    "published": "2026-11-07T15:59:00+00:00",
    "snippet": "The average daily trading volume for Ion Video (IOV) is 16,861. The opening price for Ion Video today was 0.710.",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "ION Video Limited annuncia cambiamenti nel management",
+   "link": "https://it.marketscreener.com/notizie/ion-video-limited-annuncia-cambiamenti-nel-management-ce785ed3df8ef621",
+   "published": "2026-11-15T15:52:00+00:00",
+   "snippet": "ION ha comunicato la nomina di Justyn Stedwell a segretario della società. Justyn vanta 20 anni di esperienza come segretario di società quotate all'Australian Securities Exchange e in precedenza ha..",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "ION Video Limited gibt Änderungen im Management bekannt",
+   "link": "https://de.marketscreener.com/boerse-nachrichten/ion-video-limited-gibt-aenderungen-im-management-bekannt-ce785ed3df8ef621",
+   "published": "2026-11-15T15:52:00+00:00",
+   "snippet": "ION teilte mit, dass Justyn Stedwell zum Unternehmenssekretär ernannt wurde. Justyn verfügt über 20 Jahre Erfahrung als Unternehmenssekretär von an der ASX notierten Unternehmen und war zuvor ...",
    "query": "\"ION Video\"",
    "via": "bing_news"
   },
@@ -1253,6 +1277,14 @@
    "link": "https://www.msn.com/en-au/lifestyle/misc/this-company-has-almost-no-revenue-so-why-are-its-shares-up-nearly-10x/ar-AA2hAndc",
    "published": "2026-11-17T04:43:00+00:00",
    "snippet": "A collaboration with Amazon has investors interested. The post This company has almost no revenue. So why are its shares up nearly 10X? appeared first on The Motley Fool Australia.",
+   "query": "\"Ion Video\" ASX shares",
+   "via": "bing_news"
+  },
+  {
+   "title": "Ion Video Ltd Issues 14.25 Million Performance Rights Expiring 30 November 2031",
+   "link": "https://kalkine.com.au/news/announcements/ion-video-ltd-issues-1425-million-performance-rights-expiring-30-november-2031",
+   "published": "2026-12-03T07:58:00+00:00",
+   "snippet": "Ion Video Ltd (ASX:IOV) has issued 14,250,000 unquoted performance rights expiring 30 November 2031, with the securities issued on 30 November 2026 and the notification lodged with ASX on .",
    "query": "\"Ion Video\" ASX shares",
    "via": "bing_news"
   }
@@ -1302,16 +1334,16 @@
   "Market Index": {
    "url": "https://www.marketindex.com.au/asx/iov",
    "status": 200,
-   "text_len": 11596,
+   "text_len": 11908,
    "title": "Ion Video Ltd (ASX:IOV) Share Price - Market Index",
    "snippets": [
     "Sound Commodities Iron Ore Crude Oil Gold Silver Copper Lithium Uranium Popular Pages List of ASX Companies Highest Dividend Yield Upcoming Dividends Broker Consensus ASX Announcements Director Transactions ASX Sectors ASX ETFs ASX Short Sale Data TMX Funds Australian Dollar Plans & Portfolios ASX Top 5 Portfolio Stock Scores Free & Supporter Plans Ion Video Ltd (IOV) HALTED SUSPENDED ___ : ___ · ",
-    "T). More about TMX Live pricing. OK, got it 0.00 0.00 ( 0.00 ) VOLUME DIV YIELD PE RATIO 1 YR RETURN 52 WEEK RANGE 1 YR RETURN Key Information SECTOR RANK 70 of 255 ASX RANK 1,012 of 2,358 Overview Financials Stock Scores NEW News Announcements Overview Financials Stock Scores NEW News Announcements IOV ASX Chart Snapshot Ion Video Ltd (IOV, formerly Linius Technologies Limited) is into technology",
-    "1 Week 1 Month 2026 YTD 1 Year vs Sector (1yr) - vs ASX 200 (1yr) +244.12% Size Market Cap Excludes mandatory escrowed shares and foreign shares. ASX Rank 1,012 of 2,358 Sector Rank 70 of 255 Key Fundamentals Shares Issued Sector Technology Similar Companies - EPS -$0.051 DPS $0.00 Book Value Per Share $0.006 Broker Consensus IOV is not covered by a major broker, or data from most recent compilati",
+    "T). More about TMX Live pricing. OK, got it 0.00 0.00 ( 0.00 ) VOLUME DIV YIELD PE RATIO 1 YR RETURN 52 WEEK RANGE 1 YR RETURN Key Information SECTOR RANK 70 of 255 ASX RANK 1,011 of 2,358 Overview Financials Stock Scores NEW News Announcements Overview Financials Stock Scores NEW News Announcements IOV ASX Chart Snapshot Ion Video Ltd (IOV, formerly Linius Technologies Limited) is into technology",
+    "1 Week 1 Month 2026 YTD 1 Year vs Sector (1yr) - vs ASX 200 (1yr) +244.19% Size Market Cap Excludes mandatory escrowed shares and foreign shares. ASX Rank 1,011 of 2,358 Sector Rank 70 of 255 Key Fundamentals Shares Issued Sector Technology Similar Companies - EPS -$0.051 DPS $0.00 Book Value Per Share $0.006 Broker Consensus IOV is not covered by a major broker, or data from most recent compilati",
     " Holder Notices Company Administration Non-Procedural Admission to Official List AGMs ASX Queries Capital Raises & Escrow Director Transactions Share Buy-Backs Trading Halts Price Sensitive only << < 1 2 3 4 5 > >> Corporate Overview Corporate Details Head Office Melbourne VIC 3000 Website www.ion.video Registry Automic Group Auditor William Buck Date Listed 26 Jul 2011 Upcoming Calendar (Forecast",
-    "o the ASX within 5 business days. See Director Transactions for all ASX companies. Date Director Type Amount Price Value Notes 14/09/26 Anthony Baker Sell +1,000,000 $0.395 ($395,000) As advised by the company 14/09/26 Brent Jones Sell +1,000,000 $0.395 ($395,000) As advised by the company 03/08/26 Brent Jones Issued 186,666 $0.40 $74,666 Exercise of options 03/08/26 Brent Jones Exercise 186,666 $",
+    "Issued 1,500,000 $0.72 $1,080,000 Issue of securities 30/11/26 Clark Kirby Issued 1,000,000 $0.72 $720,000 Issue of securities 14/09/26 Anthony Baker Sell +1,000,000 $0.395 ($395,000) As advised by the company 14/09/26 Brent Jones Sell +1,000,000 $0.395 ($395,000) As advised by the company 03/08/26 Brent Jones Issued 186,666 $0.40 $74,666 Exercise of options 03/08/26 Brent Jones Exercise 186,666 $",
     " $0.365 $64,360 Off-market transfer 21/05/26 Anthony Baker Exercise 1,127,419 $1.22 $1,374,622 Conversion of convertible notes 21/05/26 Anthony Baker Buy +13,746,221 $0.10 $1,374,622 Conversion of convertible notes 21/05/26 Brent Jones Transfer 246,000 $0.365 $89,790 Off-market transfer 21/05/26 Brent Jones Buy +11,586,677 $0.153 $1,768,308 Conversion of convertible notes 21/05/26 Brent Jones Exer",
-    "46,250 $1.00 $546,250 As advised by the company 01/12/25 Brent Jones Issued 50,000,000 $0.002 $100,000 As advised by the company 01/12/25 Brent Jones Sell +50,000,000 $0.002 ($75,000) Off-market trade 01/12/25 Brent Jones Issued 200,000,000 $0.002 $400,000 Director remuneration 01/12/25 Brent Jones Issued 300,000,000 $0.002 $600,000 As advised by the company Director Interests The current holdings",
+    "46,250 $1.00 $546,250 As advised by the company 01/12/25 Brent Jones Issued 50,000,000 $0.002 $100,000 As advised by the company 01/12/25 Brent Jones Sell +50,000,000 $0.002 ($75,000) Off-market trade 01/12/25 Brent Jones Issued 200,000,000 $0.002 $400,000 Director remuneration 01/12/25 Brent Jones Issued 300,000,000 $0.002 $600,000 As advised by the company Show All Director Interests The current",
     " shareholder's stake drops below 5%, the \"Shareholders Selling\" field shows full ownership as sold and sets \"New %\" to zero, even if they continue to hold shares under the limit. Name Last Notice Total Shares Shares Held (%) Citicorp Nominees Pty Limited 28/09/2026 9,262,453 6.93 Oxbo Holdings 2 Pty Ltd 28/09/2026 17,021,033 12.74 Unrandom Pty Ltd 28/09/2026 21,558,904 16.14 Technical Investing Pt"
    ],
    "data_hits": []
