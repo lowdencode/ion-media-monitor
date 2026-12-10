@@ -1,5 +1,5 @@
 {
- "fetched_at_utc": "2026-12-10T08:35:09+00:00",
+ "fetched_at_utc": "2026-12-10T08:49:00+00:00",
  "melbourne_date": "2026-12-10",
  "price_yahoo": {
   "sessions": [
@@ -1151,6 +1151,18 @@
  ],
  "news_google": [
   {
+   "title": "ION Video (ASX:IOV) Puts Its Data Centre Claims to an Independent Test - Kalkine",
+   "link": "https://kalkine.com.au/news/technology/ion-video-asxiov-puts-its-data-centre-claims-to-an-independent-test",
+   "published": "2026-12-08T03:39:00+00:00",
+   "outlet": "Kalkine",
+   "outlet_url": "https://kalkine.com.au",
+   "query": "\"ION Video\"",
+   "edition": "AU",
+   "via": "google_news",
+   "google_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMkswQUFKdkdFXzZRTmp5X2l3TFdCcUJ5ZzU1cTdIcDlDWDF3amdIQkdlUElRanBCYjlxNGY2RjE0SnpBTWpNcGtpSEJuRUt3a1hnMmZxZlEwb05rQWdDcE9xMFlrQmtSd0hodlVJekxiSmNYTmVJRE11TFFyLWlNZWtreVlUT2RYQzQtZjlUMmQ3NDhSanpVbDFxWi15S0xZb1dMQ24xSk1XZw?oc=5",
+   "enrich_error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
    "title": "The Next Frame - Ticker News",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kNTVqREVobDdBNXBwS1dzU09zRkR2STRLRlM1WDdKTHFBVVlicHc3Z0VpZkhFZ1ZUUk91aWNpQVFsQjVaQjJXa2tzTHpsYnJ3a2Z2eDJB?oc=5",
    "published": "2026-12-10T01:53:58+00:00",
@@ -1819,113 +1831,8 @@
    "via": "google_news"
   }
  ],
- "google_links_resolved": 18,
- "news_bing": [
-  {
-   "title": "Ion Video explains the future of AI-powered content - ICYMI",
-   "link": "https://www.proactiveinvestors.com.au/companies/news/1092730/ion-video-explains-the-future-of-ai-powered-content-icymi-1092730.html",
-   "published": "2026-05-21T19:15:00+00:00",
-   "snippet": "Ion Video Ltd (ASX:IOV) earlier this week outlined how its patented programmable video technology could position the company at the centre of the next wave of AI-driven media transformation, with ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
-   "title": "Ion Video restructures video to enable AI to supercharge its use",
-   "link": "https://itwire.com/business-it-news/data/ion-video-restructures-video-to-enable-ai-to-supercharge-its-use/",
-   "published": "2026-03-18T06:10:00+00:00",
-   "snippet": "Melbourne tech company Ion Video says it has solved one of the biggest structural limitations of the internet: video’s incompatibility with AI. The issue for AI is that it can analyse a video and ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
-   "title": "ION Video resets strategy, cuts liabilities and pushes towards AI commercialisation",
-   "link": "https://www.proactiveinvestors.com.au/companies/news/1088040/ion-video-resets-strategy-cuts-liabilities-and-pushes-towards-ai-commercialisation-1088040.html",
-   "published": "2026-02-27T03:19:00+00:00",
-   "snippet": "Ion Video Ltd (ASX:IOV) has detailed a sweeping strategic reset in its CEO half-year report, repositioning the company as enabling infrastructure that makes video programmable for artificial ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
-   "title": "Ion Video Ltd Issues 14.25 Million Performance Rights Expiring 30 November 2031",
-   "link": "https://kalkine.com.au/news/announcements/ion-video-ltd-issues-1425-million-performance-rights-expiring-30-november-2031",
-   "published": "2026-12-03T07:58:00+00:00",
-   "snippet": "Ion Video Ltd (ASX:IOV) has issued 14,250,000 unquoted performance rights expiring 30 November 2031, with the securities issued on 30 November 2026 and the notification lodged with ASX on .",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
-   "title": "ION Video clears debt after converting $2.65 million in notes",
-   "link": "https://au.finance.yahoo.com/news/ion-video-clears-debt-converting-014500133.html",
-   "published": "2026-05-18T18:45:00+00:00",
-   "snippet": "Ion Video Ltd (ASX:IOV) has eliminated all outstanding debt after exercising its right to convert the remaining $2.65 million in convertible notes into fully paid shares. The conversion, completed at ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
-   "title": "Ion Video Plans Equity Placement and Option Issue on ASX",
-   "link": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/4646706/ion-video-plans-equity-placement-and-option-issue-on-asx/",
-   "published": "2026-09-16T17:06:00+00:00",
-   "snippet": "An announcement from Ion Video ( (AU:IOV)) is now available. Ion Video Ltd, an ASX-listed video and media technology company trading under the ticker IOV, participates actively in Australia’s public ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
-   "title": "ION Video Raises $4.25m to Fund Technology Validation Program",
-   "link": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/4646708/ion-video-raises-4-25m-to-fund-technology-validation-program/",
-   "published": "2026-09-16T17:06:00+00:00",
-   "snippet": "The latest update is out from Ion Video ( (AU:IOV)). ION Video Ltd has secured firm commitments for a $4.25 million oversubscribed equity placement at $0.40 per share, including $1.2 million from its ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
-   "title": "Ion Video Stock Price History",
-   "link": "https://www.investing.com/equities/firestrike-resources-ltd-historical-data",
-   "published": "2026-11-08T16:00:00+00:00",
-   "snippet": "The average daily trading volume for Ion Video (IOV) is 19,606. The opening price for Ion Video today was 0.725.",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
-   "title": "Ion Video Ltd (ASX:IOV)",
-   "link": "https://kalkinemedia.com/au/companies/asx-iov",
-   "published": "2026-09-17T17:00:00+00:00",
-   "snippet": "Suite 202, 234 George Street, Welcome to Kalkine Media Pty Ltd. website. Your website access and usage is governed by the applicable Terms of Use & Privacy Policy ...",
-   "query": "\"ASX: IOV\"",
-   "via": "bing_news"
-  },
-  {
-   "title": "What Does a Debt-Free Balance Sheet Mean for ION Video Limited (ASX:IOV) and Its Video Technology?",
-   "link": "https://kalkine.com.au/news/artificial-intelligence/what-does-a-debt-free-balance-sheet-mean-for-ion-video-limited-asxiov-and-its-video-technology",
-   "published": "2026-12-02T14:55:00+00:00",
-   "snippet": "ION Video Limited, formerly Linius Technologies, describes itself as an infrastructure company virtualising video at the file architecture level. Shares in ASX:IOV ended the 2 December 2026 session ...",
-   "query": "\"ASX: IOV\"",
-   "via": "bing_news"
-  },
-  {
-   "title": "Can ION Video (ASX:IOV) Break Into Data Centres?",
-   "link": "https://kalkinemedia.com/au/stocks/healthcare/can-ion-video-asxiov-break-into-data-centres",
-   "published": "2026-10-27T23:49:00+00:00",
-   "snippet": "ION said its own preliminary modelling on AWS servers indicates improvements beyond both thresholds, but those projections have not been independently validated. The tender sets a minimum value of ...",
-   "query": "\"ASX: IOV\"",
-   "via": "bing_news"
-  },
-  {
-   "title": "Ion Video (ASX:IOV) Shares Rise With Nordic Data Centre Trial Ahead",
-   "link": "https://kalkine.com.au/news/technology/ion-video-asxiov-shares-rise-with-nordic-data-centre-trial-ahead",
-   "published": "2026-12-07T07:16:00+00:00",
-   "snippet": "Ion Video rose 1.38% to AUD 0.735 on 7 December 2026, with 26,722 shares changing hands during the session. ION and CloudMates tested five editing requests on one football broadcast in a proof of ...",
-   "query": "\"Ion Video\" ASX shares",
-   "via": "bing_news"
-  },
-  {
-   "title": "This company has almost no revenue. So why are its shares up nearly 10X?",
-   "link": "https://www.msn.com/en-au/lifestyle/misc/this-company-has-almost-no-revenue-so-why-are-its-shares-up-nearly-10x/ar-AA2hAndc",
-   "published": "2026-11-17T04:43:00+00:00",
-   "snippet": "A collaboration with Amazon has investors interested. The post This company has almost no revenue. So why are its shares up nearly 10X? appeared first on The Motley Fool Australia.",
-   "query": "\"Ion Video\" ASX shares",
-   "via": "bing_news"
-  }
- ],
+ "google_links_resolved": 19,
+ "news_bing": null,
  "news_fool": [
   {
    "title": "This company has almost no revenue. So why are its shares up nearly 10 times?",
@@ -1956,7 +1863,7 @@
    "via": "fool_feed"
   }
  ],
- "articles_enriched": 0,
+ "articles_enriched": 1,
  "news_window": "3d",
  "reddit": null,
  "ratings": {
@@ -2035,7 +1942,8 @@
   },
   {
    "source": "bing_news",
-   "ok": true
+   "ok": false,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 41"
   },
   {
    "source": "fool_feed",
