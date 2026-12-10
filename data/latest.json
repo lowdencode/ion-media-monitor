@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-10T08:49:00+00:00",
- "melbourne_date": "2026-12-10",
+ "fetched_at_utc": "2026-12-10T19:51:23+00:00",
+ "melbourne_date": "2026-12-11",
  "price_yahoo": {
   "sessions": [
    {
@@ -530,6 +530,14 @@
     "low": 0.6850000023841858,
     "close": 0.72,
     "volume": 24359
+   },
+   {
+    "date": "2026-12-10",
+    "open": 0.7250000238418579,
+    "high": 0.7250000238418579,
+    "low": 0.6850000023841858,
+    "close": 0.72,
+    "volume": 24359
    }
   ],
   "meta": {
@@ -936,11 +944,15 @@
     {
      "date": "2026-12-09",
      "close": 7258.07
+    },
+    {
+     "date": "2026-12-10",
+     "close": 7071.78
     }
    ],
-   "price": 7258.07,
-   "market_time_utc": "2026-12-09T21:00+00:00",
-   "state": "closed",
+   "price": 7071.78,
+   "market_time_utc": "2026-12-10T19:51+00:00",
+   "state": "open",
    "exchange_tz": "America/New_York",
    "name": "S&P 500"
   },
@@ -1030,11 +1042,15 @@
     {
      "date": "2026-12-09",
      "close": 24063.38
+    },
+    {
+     "date": "2026-12-10",
+     "close": 23424.58
     }
    ],
-   "price": 24063.383,
-   "market_time_utc": "2026-12-09T22:15+00:00",
-   "state": "closed",
+   "price": 23424.582,
+   "market_time_utc": "2026-12-10T19:51+00:00",
+   "state": "open",
    "exchange_tz": "America/New_York",
    "name": "Nasdaq"
   }
@@ -1183,11 +1199,51 @@
    "via": "google_news"
   },
   {
-   "title": "Watching the charts: Craig Scheef’s Technical Investing fund delivers resilient 2026 - Stockhead",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN2lFdlJKMlhrNWZBUnFvVWwtSlVzTy0wSG42LV9acHJaY054MnFjN0VrQVg4aUtXSzZldFkyTGtIOFk5bWJyOWh2VXBYalVrcVhPVzhQY2R1OEQwYTBGQnRCcUdWMktLbVlvMkxFWXN4QUp4U1dvVGZRcTRxTE0yUl9qVXIxOVVqc2ZrZzhxTTVLY3ZBX1cwU3ZOdFZZOWdrZzdNS2pJODctTTNVUy15QVpWa2JWUEE?oc=5",
-   "published": "2026-12-08T19:40:10+00:00",
-   "outlet": "Stockhead",
-   "outlet_url": "https://stockhead.com.au",
+   "title": "Woolworths under scrutiny over cyber defence after data breach - Ticker News",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcW8tR0tOMDZZZGdKamFmMXh0X3FSclQ1aEZxTXpYazc5WE9LSmRTYjF2MXRoZVY0RVJxamlKQTRIWDNOYVVJQXNQSk9Gbm5iWlBaNU5zdjFEYkhaREVuWmE1aXBWLUl0aHZMb053OE1FLW5ZaWQ2d0JsZEw5X3pUdG1Xak9Sdw?oc=5",
+   "published": "2026-12-10T19:42:28+00:00",
+   "outlet": "Ticker News",
+   "outlet_url": "https://tickernews.co",
+   "query": "\"ION Video\"",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Unemployment hits five-year peak raising concerns for young Australians - Ticker News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS0pMSVF5MVdfT3VzOUFDOGl1NWhWTV9ZU3duNEVtUHFZLVA4Zy01T1pVQkVaZzcxQVdzR3V3a3RIZDFqXy1yejZ5enlZRjEtaEFVV0dDSWFQellhYTlpcmY5NUtZQXphNUZuWGRLY2l3aGRPN3BpSjNkUFh5T0FQaWZSeHR2RUFUbkpCaWpMQm16ZnpqMjNYbkRB?oc=5",
+   "published": "2026-12-10T05:13:45+00:00",
+   "outlet": "Ticker News",
+   "outlet_url": "https://tickernews.co",
+   "query": "\"ION Video\"",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Iraq bans Grand Theft Auto VI over ‘harmful’ content - Ticker News",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BUkJhZjJUVkdVWkJNM29YSF9TYi0yb1hIamU0REtXMzRFdDV0ZGoyU0FOVGZMWDBPdkVVdm1MNkxUbXRqZVV6TlhUd0x5em5mS05zX2stTHppTkhVdUJtVVQ5ZFJPOWRoMlVydWxhYVZrcjJaRllVSU5IWUpLQQ?oc=5",
+   "published": "2026-12-10T06:42:03+00:00",
+   "outlet": "Ticker News",
+   "outlet_url": "https://tickernews.co",
+   "query": "\"ION Video\"",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "FBI chief Kash Patel makes rare visit to Russia - Ticker News",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mUC0zWW03MW9GQnYxMlZnVzNhNjRCVllGcUhvQVRTTG1SOWJ6UlVvc3lQQ1hrVy1Hb2pCM0JLVEV6aHlLSlF5V2E1V1Q5UFhFQlJxU0ZzS3ptSGFjWmgtcFZ3UjRoU2xHR19ja3lfbWlVRXRyVUNYRmFB?oc=5",
+   "published": "2026-12-10T06:39:08+00:00",
+   "outlet": "Ticker News",
+   "outlet_url": "https://tickernews.co",
+   "query": "\"ION Video\"",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Why the charts may be on side of commodities - The Cairns Post",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSzBKcE5aUldYbE81SUhXb1NBbV9JRTNFRGs0NGh0WkpCNHhHUURWN2dNbVVWYXloOXV0aUtlUUtjUURyQlBMZWJDRVJOQnNUekgzQXdSaTJ6aUhzRXBrUHc2NV8yZ29KVUNCMU96b1FmQXBsYzJHbVZueXFxc051U3dlYkZRVVN5U2tiazlPc2Rpb2dPMHVXRlBwRmgwRDJkQk9mTzU1enprbGxqemJrRkR1RnAxcGM3UG8xQkxzUVI1aGdweGloSUY2cjV1RE1la3pXaGhNektvWnNwWThyNWxIMkpMd2xYQm9SSnU0UjlobWc0TVVidmZlUDFOTERLQV9TNzVB?oc=5",
+   "published": "2026-12-08T19:56:06+00:00",
+   "outlet": "The Cairns Post",
+   "outlet_url": "https://www.cairnspost.com.au",
    "query": "\"ION Video\"",
    "edition": "US",
    "via": "google_news"
@@ -1211,17 +1267,6 @@
    "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
    "edition": "AU",
    "via": "google_news"
-  },
-  {
-   "title": "ION Video Drastically Cuts Editing Costs in Amazon-Funded Technology PoC Testing - Small Caps",
-   "link": "https://smallcaps.com.au/article/ion-video-drastically-cuts-editing-costs-in-amazon-funded-technology-poc-testing",
-   "published": "2026-11-16T08:00:00+00:00",
-   "outlet": "Small Caps",
-   "outlet_url": "https://smallcaps.com.au",
-   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
-   "edition": "AU",
-   "via": "google_news",
-   "google_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWVR1ejNqbnVtT0lfY1NIdlM2dHdjU2UwNGNOcnpCWGJ1Q1JQV3RuOHlDU0hsbUo4eUp0Yklrbm9rR2hDbFFzZTFvX1RiVk43U0s4RVlPaWFEZk9ReU9xQkhWc2pfVmJ3MjcyeVp6Nk16OEttSzFCRjQ3NEkwU2d1OWdRSkpYUXpRQnRqNWZlakVZSk5MNkZhRUlDSzQ2eGlsRVVIQjgxLU9Sa3o2YVMzbE1Mbw?oc=5"
   },
   {
    "title": "Ion Video Ltd (ASX:IOV) ASX Announcements - Market Index",
@@ -1267,26 +1312,15 @@
    "google_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91cXJKZEFOQUgybmJveUhlOG1rVlhLNk1peV9EYUdaT1VheTY0R25vN21teWhLNXQ0d2pxQnYtTlJsS0x4V2dYTTdKeUxMWDdraXVEdmVfUkQxeVZ1UUk1S0lYRVk4RUxrbGc?oc=5"
   },
   {
-   "title": "Insights: Ion Video Ltd (ASX:IOV) - Small Caps",
-   "link": "https://smallcaps.com.au/stocks/asx-iov",
-   "published": "2025-12-04T22:33:41+00:00",
+   "title": "ION Video Drastically Cuts Editing Costs in Amazon-Funded Technology PoC Testing - Small Caps",
+   "link": "https://smallcaps.com.au/article/ion-video-drastically-cuts-editing-costs-in-amazon-funded-technology-poc-testing",
+   "published": "2026-11-16T08:00:00+00:00",
    "outlet": "Small Caps",
    "outlet_url": "https://smallcaps.com.au",
    "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
    "edition": "AU",
    "via": "google_news",
-   "google_link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oSnNJSC05MUNRVHJHYWo1YklXY0FoU2YxYkFQWFBlM2FMYXNUNGJKUVdTOEdnRDdvOEV2WTV2OHlmVmtQZGZXY1NLS2JPc2lu?oc=5"
-  },
-  {
-   "title": "Ion Video (ASX:IOV) Rebuilds for Growth - Small Caps",
-   "link": "https://smallcaps.com.au/videos/ion-video-ceo-outlines-5-for-5-plan-to-scale-video-ip",
-   "published": "2026-07-09T07:00:00+00:00",
-   "outlet": "Small Caps",
-   "outlet_url": "https://smallcaps.com.au",
-   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
-   "edition": "AU",
-   "via": "google_news",
-   "google_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQzVlcHkxS0V2T25rekdRcHFNLXBsVFVlVkR5NnRKZEJDNzg5cHI1SEJ2RDFFOTFQTndKcGVCWHl6elFZNGdJVkJqM3MyV1R6eWRSakVzeEkwRk5oaHB4aDdiLWszOElpU3IyOHgwNXdkNV82NURfb3ZKM1ZTN0Z0dEZfcDk0Y2wtSzd3Qkp3?oc=5"
+   "google_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWVR1ejNqbnVtT0lfY1NIdlM2dHdjU2UwNGNOcnpCWGJ1Q1JQV3RuOHlDU0hsbUo4eUp0Yklrbm9rR2hDbFFzZTFvX1RiVk43U0s4RVlPaWFEZk9ReU9xQkhWc2pfVmJ3MjcyeVp6Nk16OEttSzFCRjQ3NEkwU2d1OWdRSkpYUXpRQnRqNWZlakVZSk5MNkZhRUlDSzQ2eGlsRVVIQjgxLU9Sa3o2YVMzbE1Mbw?oc=5"
   },
   {
    "title": "Brent Jones | Executive Chairman,Executive Director | Ion Video Ltd - Market Index",
@@ -1300,15 +1334,15 @@
    "google_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMMG91R2c1dWU2ZzBYcWlicXhqaklmM2tnNVBIVHE1TlJnQ3dQaXQwT0NLaEJUbnFmOXFjb2pfak40YlRDZHVlTlNoTUYtM3R2dXdGS3UxUkgzU0ZxRG0tcUZPVi1WNGM?oc=5"
   },
   {
-   "title": "ION Video Unveils Programmable Video: A New Infrastructure Layer for AI - smallcaps.com.au",
-   "link": "https://smallcaps.com.au/article/ion-video-unveils-programmable-video-a-new-infrastructure-layer-for-ai",
-   "published": "2026-02-14T08:00:00+00:00",
-   "outlet": "smallcaps.com.au",
+   "title": "Insights: Ion Video Ltd (ASX:IOV) - Small Caps",
+   "link": "https://smallcaps.com.au/stocks/asx-iov",
+   "published": "2025-12-04T22:33:41+00:00",
+   "outlet": "Small Caps",
    "outlet_url": "https://smallcaps.com.au",
    "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
    "edition": "AU",
    "via": "google_news",
-   "google_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2RnaXBPVWN2U3hPWmJnTUV6ZVdBb1dFMGtRZ0htMmFWWFptNWhCRVpRRk42NkR0b29SSVlSSEtSS1Q3bTUzdGVPSE5xV3RuTXBPWDV2YzRVa3NScjYyVFJwZzhGckU2LUxMTUd0eUt0dFBJb2NwYVdJLW9mWlZ3a3JOLVpIeHlvREhtdWlFR2F4ckVYa1BIVDJkV2M4dFNDdkNqWVF3?oc=5"
+   "google_link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oSnNJSC05MUNRVHJHYWo1YklXY0FoU2YxYkFQWFBlM2FMYXNUNGJKUVdTOEdnRDdvOEV2WTV2OHlmVmtQZGZXY1NLS2JPc2lu?oc=5"
   },
   {
    "title": "Daily Special: Li-S Energy, Western Gold Resources, ION Video, Imagion Biosystems, AdAlta - Sharecafe",
@@ -1320,6 +1354,17 @@
    "edition": "AU",
    "via": "google_news",
    "google_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZURmaTljWGFFZ25mMDltN2R1N2JJMmQ0ZE1INnFZQkFwU1hUSWFSWG5XeGJxSV96VzNJT3hWNWJRdnBNdURZUGdvazQwZHJGUlFNSE5DY2VRVEswT1JtZTJSd2hQS1FLYTJVQTIwc214ZE5Nbk1XLWJ0QVhJVURrOEM2OHR5WElfT1BsY2IwUm1BZTVzOVJFcFkwS0RZMFpCOGZ2S242YUYzZ3pPUXIydm8wX1g0aG1WN196NEExOUVnQlk?oc=5"
+  },
+  {
+   "title": "Ion Video (ASX:IOV) Rebuilds for Growth - Small Caps",
+   "link": "https://smallcaps.com.au/videos/ion-video-ceo-outlines-5-for-5-plan-to-scale-video-ip",
+   "published": "2026-07-09T07:00:00+00:00",
+   "outlet": "Small Caps",
+   "outlet_url": "https://smallcaps.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news",
+   "google_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQzVlcHkxS0V2T25rekdRcHFNLXBsVFVlVkR5NnRKZEJDNzg5cHI1SEJ2RDFFOTFQTndKcGVCWHl6elFZNGdJVkJqM3MyV1R6eWRSakVzeEkwRk5oaHB4aDdiLWszOElpU3IyOHgwNXdkNV82NURfb3ZKM1ZTN0Z0dEZfcDk0Y2wtSzd3Qkp3?oc=5"
   },
   {
    "title": "Response to ASX Price Query - Market Index",
@@ -1341,6 +1386,17 @@
    "edition": "AU",
    "via": "google_news",
    "google_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeENwLUhwLTVadHEyVXo0N3lpMXNRal9zUlc1eEhOQVNXUXBqTjRYQ3dVYmIyMF9HSnp0T3AwT29XWW5XNjcweURJTG5KM1d1TmQtRTVOOHJVT0FILUZZZkY3dHNvZ0VweDk5cmdOZDVXdlBDMGxOTFAtTWpRSEdRTTZPWkp1NUdTRTV4clFBWWRCOTJZNzk3elJkd0NOcC1PYkYzaGVXdlllcFRfQ2FkZFJnRWM?oc=5"
+  },
+  {
+   "title": "ION Video Unveils Programmable Video: A New Infrastructure Layer for AI - smallcaps.com.au",
+   "link": "https://smallcaps.com.au/article/ion-video-unveils-programmable-video-a-new-infrastructure-layer-for-ai",
+   "published": "2026-02-14T08:00:00+00:00",
+   "outlet": "smallcaps.com.au",
+   "outlet_url": "https://smallcaps.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news",
+   "google_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2RnaXBPVWN2U3hPWmJnTUV6ZVdBb1dFMGtRZ0htMmFWWFptNWhCRVpRRk42NkR0b29SSVlSSEtSS1Q3bTUzdGVPSE5xV3RuTXBPWDV2YzRVa3NScjYyVFJwZzhGckU2LUxMTUd0eUt0dFBJb2NwYVdJLW9mWlZ3a3JOLVpIeHlvREhtdWlFR2F4ckVYa1BIVDJkV2M4dFNDdkNqWVF3?oc=5"
   },
   {
    "title": "IOV:ASX Announcement - Share Consolidation Completed - 29 Jan 2026 - Market Index",
@@ -1375,16 +1431,6 @@
    "via": "google_news"
   },
   {
-   "title": "This company has almost no revenue. So why are its shares up nearly 10 times? - The Motley Fool Australia",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbVZfX1FzVm5XTVd3MUgtdDFnWWp5NlRvRmxFYjdjZXF3VTFJZWZjV2tIeTBiT0F3RkxwN21BTHhvMld4bkxxMnlNZkJZVWFOTDBXdXUyYzJvYVpuWEJMQUpZaVR3RFZUQ3EwSWJrN2RTYnFneTBxdHF2NjRuT2RlelFKSXg0YVBZNmctS01tWTN2b2dPTHNXbS03cjZqOFgzWlEwS1dBVzc0UQ?oc=5",
-   "published": "2026-11-17T08:00:00+00:00",
-   "outlet": "The Motley Fool Australia",
-   "outlet_url": "https://www.fool.com.au",
-   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
-   "edition": "AU",
-   "via": "google_news"
-  },
-  {
    "title": "Appointment of Company Secretary - Market Index",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYVh5UmRwSUFFaVNaaFZ5YWlxdnk0Um1iRU5fVFhCZ2FMZkpzcW1uWEU5LUF4VGdpUnYtZ1dKSVJrZGxQWW93Wml4Rm83RFI1T2tLQW1YUmNsN0ladWpIbm9SQW0wN01jVjc4ZmZnQm1NSTFlWVZvTVRiWE9NOGFFdkNDa2dIUFZHZ3VDSmJXVF9STFpoMjhLcTZvTjhDeHJGdWc2TUpCVWdnd1BDTUFEbTBwcFZzczRacldFSTQwVTU?oc=5",
    "published": "2026-11-17T05:42:57+00:00",
@@ -1404,6 +1450,17 @@
    "edition": "AU",
    "via": "google_news",
    "google_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PUVlsQmQyc2lrZlBZdUdjZW9weGhpaDNnOGxNLWZ5c2JJZ3JSU01VcW95dE52Z09TR2RMS29YTEhqMW1ILV9pYV9ZQTBjMzF0NTZOOFJ3?oc=5"
+  },
+  {
+   "title": "IOV:ASX Announcement - Notification regarding unquoted securities - IOV - 23 Nov 2026 - Market Index",
+   "link": "https://www.marketindex.com.au/asx/iov/announcements/notification-regarding-unquoted-securities-iov-6A1356457",
+   "published": "2026-11-23T08:00:00+00:00",
+   "outlet": "Market Index",
+   "outlet_url": "https://www.marketindex.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news",
+   "google_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSm1mb0lEVjlmNTlVNk9YZFY2TUdiLVZQVjRhODBsWnRNMEJPY2NzeS11czl0bHhNNEwtX3BhbEpqOGI0eWV2T1RMSFBPT0EteXpXaUkzNnlFOVBuLVVjeU55YUpHbnJGdzRlYjltRDdqb21WbUZwOWd6c2U0UDBoNDhZaEU5Sjl3MVFZODAxUkx0QVIzOUxrMTZWWmE0V2NuTHQyWXRkemJtejVuU1E?oc=5"
   },
   {
    "title": "Market Announcement - Market Index",
@@ -1457,6 +1514,16 @@
    "edition": "AU",
    "via": "google_news",
    "google_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU0N2N0V3Nk1XNkF1S0NKRzlXeHdzcWR2dFVvWU5xMU1oeWFLODBldEJBcGY4UGJaSTdDUEJNdHVJS2J2czZRb2RDWi1zam1PTGtTM1NSVUFzTUIxd0hJby1aRGxxN0ZLaGZHdW9XTS1pV3BSZEg0bkwyaEZRdjdTMnlKNFh2czVkQ1hJM2VGS3VhdW5vMFIxNnZMQ0RQV0U0QmVUNFFlaW9rQQ?oc=5"
+  },
+  {
+   "title": "This company has almost no revenue. So why are its shares up nearly 10 times? - The Motley Fool Australia",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbVZfX1FzVm5XTVd3MUgtdDFnWWp5NlRvRmxFYjdjZXF3VTFJZWZjV2tIeTBiT0F3RkxwN21BTHhvMld4bkxxMnlNZkJZVWFOTDBXdXUyYzJvYVpuWEJMQUpZaVR3RFZUQ3EwSWJrN2RTYnFneTBxdHF2NjRuT2RlelFKSXg0YVBZNmctS01tWTN2b2dPTHNXbS03cjZqOFgzWlEwS1dBVzc0UQ?oc=5",
+   "published": "2026-11-17T08:00:00+00:00",
+   "outlet": "The Motley Fool Australia",
+   "outlet_url": "https://www.fool.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
   },
   {
    "title": "IOV:ASX Announcement - Notice of Annual General Meeting/Proxy Form - 30 Oct 2026 - Market Index",
@@ -1536,6 +1603,16 @@
    "published": "2026-11-23T02:11:31+00:00",
    "outlet": "Small Caps",
    "outlet_url": "https://smallcaps.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Watching the charts: Craig Scheef’s Technical Investing fund delivers resilient 2026 - Stockhead",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN2lFdlJKMlhrNWZBUnFvVWwtSlVzTy0wSG42LV9acHJaY054MnFjN0VrQVg4aUtXSzZldFkyTGtIOFk5bWJyOWh2VXBYalVrcVhPVzhQY2R1OEQwYTBGQnRCcUdWMktLbVlvMkxFWXN4QUp4U1dvVGZRcTRxTE0yUl9qVXIxOVVqc2ZrZzhxTTVLY3ZBX1cwU3ZOdFZZOWdrZzdNS2pJODctTTNVUy15QVpWa2JWUEE?oc=5",
+   "published": "2026-12-08T19:40:10+00:00",
+   "outlet": "Stockhead",
+   "outlet_url": "https://stockhead.com.au",
    "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
    "edition": "AU",
    "via": "google_news"
@@ -1761,16 +1838,6 @@
    "via": "google_news"
   },
   {
-   "title": "Closing Bell: ASX lifts as miners lock-in for third day of gains - Stockhead",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWFwMjhuSy1uajJZVFh3RUdDbFNmLXgtcEtnVHoxYmRrbEJGM0ZDaFRKUnJnS3JkcGF6NW5ENGVkRTRRa29KdVdSNl9HY1RGZlVJbHJSLTFjYkxjMng3a253SFNLYXk4Wko5dHM5ZndWZTcwVmJ4MUlpTlZidndNek1UTjZ0WmxxZEx3SG9DLU5UX3BKN1F0ZkdB?oc=5",
-   "published": "2026-07-23T07:00:00+00:00",
-   "outlet": "Stockhead",
-   "outlet_url": "https://stockhead.com.au",
-   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
-   "edition": "AU",
-   "via": "google_news"
-  },
-  {
    "title": "Closing Bell: Escalating Middle East tensions fuel scramble for energy as ASX closes flat - Stockhead",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUnRCZ3RyeTlWZGFLUm9oZlpWdTZvNkg2aXZrdFlndnYwYmhXYlFLU056ZzVUNDNLN1NqSWNadE9pLUFhRGYyQUdkb0xRT1A5dnZHeDdyM1VMX1FsaGNBTW15eWpFSkFYUVVPMmxnR2MtRzBtcm9XWDRIRGhxUVhqZmg3cnlhY3V4dWN2ZFNzNHFFZDY3STl0ZS03blEzTXp5UkFBbkNpb2VBYmJvV3REQ2Q2dVlIdkV3VmJz?oc=5",
    "published": "2026-07-20T07:00:00+00:00",
@@ -1831,8 +1898,105 @@
    "via": "google_news"
   }
  ],
- "google_links_resolved": 19,
- "news_bing": null,
+ "google_links_resolved": 20,
+ "news_bing": [
+  {
+   "title": "Ion Video explains the future of AI-powered content - ICYMI",
+   "link": "https://www.proactiveinvestors.com.au/companies/news/1092730/ion-video-explains-the-future-of-ai-powered-content-icymi-1092730.html",
+   "published": "2026-05-21T19:15:00+00:00",
+   "snippet": "Ion Video Ltd (ASX:IOV) earlier this week outlined how its patented programmable video technology could position the company at the centre of the next wave of AI-driven media transformation, with ...",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Ion Video restructures video to enable AI to supercharge its use",
+   "link": "https://itwire.com/business-it-news/data/ion-video-restructures-video-to-enable-ai-to-supercharge-its-use/",
+   "published": "2026-03-18T06:10:00+00:00",
+   "snippet": "Melbourne tech company Ion Video says it has solved one of the biggest structural limitations of the internet: video’s incompatibility with AI. The issue for AI is that it can analyse a video and ...",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "ION Video resets strategy, cuts liabilities and pushes towards AI commercialisation",
+   "link": "https://www.proactiveinvestors.com.au/companies/news/1088040/ion-video-resets-strategy-cuts-liabilities-and-pushes-towards-ai-commercialisation-1088040.html",
+   "published": "2026-02-27T03:19:00+00:00",
+   "snippet": "Ion Video Ltd (ASX:IOV) has detailed a sweeping strategic reset in its CEO half-year report, repositioning the company as enabling infrastructure that makes video programmable for artificial ...",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Ion Video Ltd Issues 14.25 Million Performance Rights Expiring 30 November 2031",
+   "link": "https://kalkine.com.au/news/announcements/ion-video-ltd-issues-1425-million-performance-rights-expiring-30-november-2031",
+   "published": "2026-12-03T07:58:00+00:00",
+   "snippet": "Ion Video Ltd (ASX:IOV) has issued 14,250,000 unquoted performance rights expiring 30 November 2031, with the securities issued on 30 November 2026 and the notification lodged with ASX on .",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Ion Video Plans Equity Placement and Option Issue on ASX",
+   "link": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/4646706/ion-video-plans-equity-placement-and-option-issue-on-asx/",
+   "published": "2026-09-16T17:06:00+00:00",
+   "snippet": "An announcement from Ion Video ( (AU:IOV)) is now available. Ion Video Ltd, an ASX-listed video and media technology company trading under the ticker IOV, participates actively in Australia’s public ...",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "ION Video Raises $4.25m to Fund Technology Validation Program",
+   "link": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/4646708/ion-video-raises-4-25m-to-fund-technology-validation-program/",
+   "published": "2026-09-16T17:06:00+00:00",
+   "snippet": "The latest update is out from Ion Video ( (AU:IOV)). ION Video Ltd has secured firm commitments for a $4.25 million oversubscribed equity placement at $0.40 per share, including $1.2 million from its ...",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Ion Video Stock Price History",
+   "link": "https://www.investing.com/equities/firestrike-resources-ltd-historical-data",
+   "published": "2026-11-08T16:00:00+00:00",
+   "snippet": "The average daily trading volume for Ion Video (IOV) is 19,606. The opening price for Ion Video today was 0.725.",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Ion Video Ltd (ASX:IOV)",
+   "link": "https://kalkinemedia.com/au/companies/asx-iov",
+   "published": "2026-09-17T17:00:00+00:00",
+   "snippet": "Suite 202, 234 George Street, Welcome to Kalkine Media Pty Ltd. website. Your website access and usage is governed by the applicable Terms of Use & Privacy Policy ...",
+   "query": "\"ASX: IOV\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Can ION Video (ASX:IOV) Break Into Data Centres?",
+   "link": "https://kalkinemedia.com/au/stocks/healthcare/can-ion-video-asxiov-break-into-data-centres",
+   "published": "2026-10-27T23:49:00+00:00",
+   "snippet": "ION said its own preliminary modelling on AWS servers indicates improvements beyond both thresholds, but those projections have not been independently validated. The tender sets a minimum value of ...",
+   "query": "\"ASX: IOV\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "What Does a Debt-Free Balance Sheet Mean for ION Video Limited (ASX:IOV) and Its Video Technology?",
+   "link": "https://kalkine.com.au/news/artificial-intelligence/what-does-a-debt-free-balance-sheet-mean-for-ion-video-limited-asxiov-and-its-video-technology",
+   "published": "2026-12-02T14:55:00+00:00",
+   "snippet": "ION Video Limited, formerly Linius Technologies, describes itself as an infrastructure company virtualising video at the file architecture level. Shares in ASX:IOV ended the 2 December 2026 session ...",
+   "query": "\"ASX: IOV\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Ion Video (ASX:IOV) Shares Rise With Nordic Data Centre Trial Ahead",
+   "link": "https://kalkine.com.au/news/technology/ion-video-asxiov-shares-rise-with-nordic-data-centre-trial-ahead",
+   "published": "2026-12-07T07:16:00+00:00",
+   "snippet": "Ion Video rose 1.38% to AUD 0.735 on 7 December 2026, with 26,722 shares changing hands during the session. ION and CloudMates tested five editing requests on one football broadcast in a proof of ...",
+   "query": "\"Ion Video\" ASX shares",
+   "via": "bing_news"
+  },
+  {
+   "title": "This company has almost no revenue. So why are its shares up nearly 10X?",
+   "link": "https://www.msn.com/en-au/lifestyle/misc/this-company-has-almost-no-revenue-so-why-are-its-shares-up-nearly-10x/ar-AA2hAndc",
+   "published": "2026-11-17T04:43:00+00:00",
+   "snippet": "A collaboration with Amazon has investors interested. The post This company has almost no revenue. So why are its shares up nearly 10X? appeared first on The Motley Fool Australia.",
+   "query": "\"Ion Video\" ASX shares",
+   "via": "bing_news"
+  }
+ ],
  "news_fool": [
   {
    "title": "This company has almost no revenue. So why are its shares up nearly 10 times?",
@@ -1870,7 +2034,7 @@
   "Morningstar": {
    "url": "https://www.morningstar.com.au/investments/security/asx/IOV",
    "status": 200,
-   "text_len": 3724,
+   "text_len": 3751,
    "title": "Ion Video Ltd (asx:IOV) Share Price | Morningstar",
    "snippets": [
     "arket News ASX Today How to invest in stocks? Stocks News & Analysis stocks ASX share plunges after poor results As margins deteriorate, we lower our fair value. Johannes Faul, CFA | 09 December 2026 stocks Undervalued ASX share stands out AI fears and short term headwinds mask long-term value. Mark Taylor | 09 December 2026 stocks Chart of the Week: ASX value opportunities beyond the index heavyw"
@@ -1942,8 +2106,7 @@
   },
   {
    "source": "bing_news",
-   "ok": false,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 41"
+   "ok": true
   },
   {
    "source": "fool_feed",
