@@ -1,5 +1,5 @@
 {
- "fetched_at_utc": "2026-12-13T08:10:56+00:00",
+ "fetched_at_utc": "2026-12-13T08:29:43+00:00",
  "melbourne_date": "2026-12-13",
  "price_yahoo": {
   "sessions": [
@@ -1785,18 +1785,18 @@
    "via": "bing_news"
   },
   {
-   "title": "Ion Video Plans Equity Placement and Option Issue on ASX",
-   "link": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/4646706/ion-video-plans-equity-placement-and-option-issue-on-asx/",
-   "published": "2026-09-16T17:06:00+00:00",
-   "snippet": "An announcement from Ion Video ( (AU:IOV)) is now available. Ion Video Ltd, an ASX-listed video and media technology company trading under the ticker IOV, participates actively in Australia’s public ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
    "title": "Ion Video Ltd Issues 14.25 Million Performance Rights Expiring 30 November 2031",
    "link": "https://kalkine.com.au/news/announcements/ion-video-ltd-issues-1425-million-performance-rights-expiring-30-november-2031",
    "published": "2026-12-03T07:58:00+00:00",
    "snippet": "Ion Video Ltd (ASX:IOV) has issued 14,250,000 unquoted performance rights expiring 30 November 2031, with the securities issued on 30 November 2026 and the notification lodged with ASX on .",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Ion Video Plans Equity Placement and Option Issue on ASX",
+   "link": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/4646706/ion-video-plans-equity-placement-and-option-issue-on-asx/",
+   "published": "2026-09-16T17:06:00+00:00",
+   "snippet": "An announcement from Ion Video ( (AU:IOV)) is now available. Ion Video Ltd, an ASX-listed video and media technology company trading under the ticker IOV, participates actively in Australia’s public ...",
    "query": "\"ION Video\"",
    "via": "bing_news"
   },
@@ -1809,22 +1809,6 @@
    "via": "bing_news"
   },
   {
-   "title": "Ion Video Ltd (LNNTF) Shareholder/Analyst Call Transcript",
-   "link": "https://seekingalpha.com/article/4921730-ion-video-ltd-lnntf-shareholder-analyst-call-transcript",
-   "published": "2026-07-14T00:00:00+00:00",
-   "snippet": "Well, good morning, everyone, and welcome. My name is Anthony Baker. I'm CEO of ION Video. Today, we're hosting this live Q&A to address the many questions we received from shareholders. Joining me ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
-   "title": "Ion Video",
-   "link": "https://www.businessnews.com.au/Company/Ion-Video",
-   "published": "2026-04-05T01:43:00+00:00",
-   "snippet": "Get notifications in MyBN when activity occurs. Yes. Corporate subscriptions are available for teams and organisations, with discounted rates as user numbers increase. Pricing starts from $1,625 + GST ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
    "title": "Ion Video Stock Price History",
    "link": "https://www.investing.com/equities/firestrike-resources-ltd-historical-data",
    "published": "2026-11-11T16:00:00+00:00",
@@ -1833,10 +1817,10 @@
    "via": "bing_news"
   },
   {
-   "title": "Ion Video (IOV) Stock Split History",
-   "link": "https://www.investing.com/equities/firestrike-resources-ltd-historical-data-splits",
-   "published": "2026-01-19T16:00:00+00:00",
-   "snippet": "Explore the full Ion Video stock split history. Explore the IOV stock split dates, split ratios, and view how many times Ion Video has split its shares.",
+   "title": "Ion Video Ltd (LNNTF) Shareholder/Analyst Call Transcript",
+   "link": "https://seekingalpha.com/article/4921730-ion-video-ltd-lnntf-shareholder-analyst-call-transcript",
+   "published": "2026-07-14T00:00:00+00:00",
+   "snippet": "Well, good morning, everyone, and welcome. My name is Anthony Baker. I'm CEO of ION Video. Today, we're hosting this live Q&A to address the many questions we received from shareholders. Joining me ...",
    "query": "\"ION Video\"",
    "via": "bing_news"
   },
@@ -1845,14 +1829,6 @@
    "link": "https://kalkinemedia.com/au/stocks/healthcare/can-ion-video-asxiov-break-into-data-centres",
    "published": "2026-10-27T23:49:00+00:00",
    "snippet": "ION said its own preliminary modelling on AWS servers indicates improvements beyond both thresholds, but those projections have not been independently validated. The tender sets a minimum value of ...",
-   "query": "\"ASX: IOV\"",
-   "via": "bing_news"
-  },
-  {
-   "title": "Ion Video Ltd (ASX:IOV)",
-   "link": "https://kalkinemedia.com/au/companies/asx-iov",
-   "published": "2026-09-17T17:00:00+00:00",
-   "snippet": "Suite 202, 234 George Street, Welcome to Kalkine Media Pty Ltd. website. Your website access and usage is governed by the applicable Terms of Use & Privacy Policy ...",
    "query": "\"ASX: IOV\"",
    "via": "bing_news"
   },
