@@ -1,5 +1,5 @@
 {
- "fetched_at_utc": "2026-12-14T08:45:44+00:00",
+ "fetched_at_utc": "2026-12-14T08:57:57+00:00",
  "melbourne_date": "2026-12-14",
  "price_yahoo": {
   "sessions": [
@@ -1127,11 +1127,31 @@
  ],
  "news_google": [
   {
-   "title": "Albanese marks Bondi anniversary, promises more action on antisemitism - Ticker News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdi1Dd3puQm5DZmp4XzVSU1BvNVZJSjFqSDdjcGhDeEdFSzQ3Wkgwd2JzSEotcE12WXlKOTJJZU5iV1hid0JiRkZ5bHdOcFR6YVZubmItWkpEbTdKWDJoVmNsdTJtSmx4c25jYUJ2ZmdTNkNwN2V0dG51TEZqeldCM3gxNUlGdGZWTUlMN0ZxWk1oMXg3T01n?oc=5",
-   "published": "2026-12-13T19:06:30+00:00",
+   "title": "Capability X (ASX:CX8) Brings Local AI Processing to Industrial Worksites - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRThkdEhHUW1vRTVYdU9Hb3RVWEN0U3Q4NFV6akFYUVY5VkJoQ3l3NXFQZE5FOEpuLUlzMmY1MHBVeTZEZFN3RWxFbVkzLVNPZGhnLXg3UVBacGF3NV9xTk5sUjl0RjZ1b09HVzdOU01uVURYamN2SkUxMkdPVmpfazBsTWM0VTY5QUZJLXBpczJ6Yy0yb1dKQTBXRk5WTDd2S3JYRWc3TGdlc1BwR003RC1xcmdVQWxtYTNJSlBSdw?oc=5",
+   "published": "2026-12-14T08:05:00+00:00",
+   "outlet": "Kalkine",
+   "outlet_url": "https://kalkine.com.au",
+   "query": "\"ION Video\"",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Oil prices drop eases inflation fears, U.S. yields fall - Ticker News",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdHBfLXhkOXJ3VEJsY1VRZ2g3bEhBT3lmMzRLR0ZHQk5NNUhwem1vTWE5MVE1azFWR3N2aFJzWHdhV1BmcUlYelFreGNORE9hSXZXaVdwMzR3eDdNcEJJWFRHNnFMc19zaWVlcDhiQ3RsbV9iQnA0UkYxdWd1MllscnNR?oc=5",
+   "published": "2026-12-14T02:47:35+00:00",
    "outlet": "Ticker News",
    "outlet_url": "https://tickernews.co",
+   "query": "\"ION Video\"",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "AUCyber (ASX:CYB) Offers Australian Hosting for Business AI Applications - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOVVHZHFpTk52dE5sNFhXRTkwSURiODVHX0pSMTVWQnZVd2FRRkthUVdKN1FXQ0QwN2x0cTZ6WlJwQkFZRE9KZzdxOUJUWkJab1VuTmtPS2doaWdlSEV4ZU1TamhOdVg1bF9mOFZ5Q0xTZEgwYTBnTEVRUEMxRU9QbWcxM3o4MUU4WWNubHZ6X0M0UUdkRDE5ZThhZFZ3a1RKLXBZQjdFODhnTDdhM0pQNENNSjh6V2w3a0VCdlZR?oc=5",
+   "published": "2026-12-14T08:05:00+00:00",
+   "outlet": "Kalkine",
+   "outlet_url": "https://kalkine.com.au",
    "query": "\"ION Video\"",
    "edition": "AU",
    "via": "google_news"
@@ -1142,6 +1162,16 @@
    "published": "2026-12-14T05:56:49+00:00",
    "outlet": "Ticker News",
    "outlet_url": "https://tickernews.co",
+   "query": "\"ION Video\"",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Knosys (ASX:KNO) Develops AI Library Software Alongside KnowledgeIQ Contracts - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWkRYMHpIVXR6ejNHTnJNd3NHQjJaMHdSQ3U1VGVreWdNWElrMWtoTzNlUnNzUW5DSDB2aXpqc1o5bVhYbDlkT2lwN1RuMVhtdjBsZjhwd0Z1SUpYOWRra0JJSnBPeHBpbm1WbFdyXzZXU1BhekY4aW5LaHJ0N0huUXhRbW5wUUx5SXQwQXkwWmFCdEl0Mnl0aWFjYU4zd2tmWkc5UXA3VkNNNDg0MnRCM0NXNUhsMlVmVnpEY01XUFRiVm9p?oc=5",
+   "published": "2026-12-14T08:05:00+00:00",
+   "outlet": "Kalkine",
+   "outlet_url": "https://kalkine.com.au",
    "query": "\"ION Video\"",
    "edition": "AU",
    "via": "google_news"
@@ -1160,6 +1190,16 @@
    "title": "Serbia investigates deadly Prva Iskra factory explosions - Ticker News",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX2k1MFgzdmlBc0x4bm5zMDJlMGc1UDlpMVdNYTE0SWpFLXhPLWdvQTQwQTExbXFkMGotMlZseUhjRElwdVdHVDhzR09BdnB5M3JSQVZWY0VPbE5JRVRhbVgxcEpyODVpVVAxYnAzU1dSemlWRlNmNU9JM05VY2Z5WmJ0eGI0Zw?oc=5",
    "published": "2026-12-14T05:56:59+00:00",
+   "outlet": "Ticker News",
+   "outlet_url": "https://tickernews.co",
+   "query": "\"ION Video\"",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Albanese marks Bondi anniversary, promises more action on antisemitism - Ticker News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdi1Dd3puQm5DZmp4XzVSU1BvNVZJSjFqSDdjcGhDeEdFSzQ3Wkgwd2JzSEotcE12WXlKOTJJZU5iV1hid0JiRkZ5bHdOcFR6YVZubmItWkpEbTdKWDJoVmNsdTJtSmx4c25jYUJ2ZmdTNkNwN2V0dG51TEZqeldCM3gxNUlGdGZWTUlMN0ZxWk1oMXg3T01n?oc=5",
+   "published": "2026-12-13T19:06:30+00:00",
    "outlet": "Ticker News",
    "outlet_url": "https://tickernews.co",
    "query": "\"ION Video\"",
@@ -1187,6 +1227,16 @@
    "via": "google_news"
   },
   {
+   "title": "Alice Huang ousted after Megaspeed scandal fallout - Ticker News",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKQ0RGZkZ4T2tJNGVjb3Z2NktDN1VKdndvaDVOMThzS3ZSX0RySloxcjM4ZmlxMjNaZ0VCZHViQWhrb0FyZ2w1UExkQTBjeHJnclFFSkxWTEd4NlMwVXpHNVZTWGpoUEhhdENOT2RVRXdTcUNweFpKSjg3M21jZw?oc=5",
+   "published": "2026-12-14T01:24:42+00:00",
+   "outlet": "Ticker News",
+   "outlet_url": "https://tickernews.co",
+   "query": "\"ion.video\"",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
    "title": "IOV:ASX Announcement - Alteration in Proposed Performance-Based Securities - 13 Nov 2026 - Market Index",
    "link": "https://www.marketindex.com.au/asx/iov/announcements/alteration-in-proposed-performance-based-securities-6A1354988",
    "published": "2026-11-13T08:00:00+00:00",
@@ -1207,6 +1257,16 @@
    "edition": "AU",
    "via": "google_news",
    "google_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtSUtuSHlvZVlsM2JOQXc0MXBJejVza183a29UeTZaODdMVkxidzVlYmlTbVRIOVpXNTY0NVhqaHFDR195MVY1VUNuS3k1UFd5VE8yR3RRbzVqLVVpNmgxdUt3?oc=5"
+  },
+  {
+   "title": "FINAL ASX Announcement - Connfirmation of Product Showcase QA_.docx - Market Index",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQanRkNTA1aGZ4NmFZUE9TRkl1UUFnTVhFM1NsM0dtb2h4N1FuRlRtZ2V6SFY2TGFNaFZJeXhmY2NiaUIxX0ZhaTR2ZWdxMTVkWHZyZnFXYzI1UlkzdTRIUTE3cGlmQ0tFNDVfSmNWd0JlV0E0dFYxV1JqQVhtZ2lxNVkxeGpzT0pIa0dzMDFXUEp1MnFRaGc4Z2NPbnhxMVdEWklSbUtFc0hZWm5VYjlIUXNRMURHSWJZSnM5U3pfSmI1eWdGU1FfZDVtUXpfSW8?oc=5",
+   "published": "2026-02-09T08:00:00+00:00",
+   "outlet": "Market Index",
+   "outlet_url": "https://www.marketindex.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
   },
   {
    "title": "Ion Video Ltd (ASX:IOV) Share Price - Market Index",
@@ -1838,6 +1898,16 @@
    "via": "google_news"
   },
   {
+   "title": "Lunch Wrap: CSL spooks the market as ASX slides - Stockhead",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYlhueXdkWTJlbWhGaTFXbGRCMU1mSHVCT21hTzB3ZWI3TXpMZjRDamVUOVJKXzJySnJicDM1M3dnd2J4RFNja2Zsc0pqOThwakpDRHBEU3p0bnNBUGhlenA5aXRwX2UxQjRiNHc3OFJvTEZOU2dDdk16MTB1Yk5UWXFMTVpmZUNSaWNKbjY0WDFVdw?oc=5",
+   "published": "2026-05-11T07:00:00+00:00",
+   "outlet": "Stockhead",
+   "outlet_url": "https://stockhead.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
    "title": "Lunch Wrap: ASX slips into red, but lithium has other ideas - Stockhead",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNDFYcHFwY3o1MXU4UmlzUTZabjVQWmhZcFRFSEstbnRIaTBmX28tbW52bDNzb25mZnBWQ2Q0d0ZkcVFNckZRMDBiM0o3VDdtYW1yS21PZ3k5VUhxdUphMkFVRlJwdnFkSDJGR0hSeUdya3Q3MXdvUXhJQkFSbUhobE43bjEyUFFKTE1iRDJubzdSdw?oc=5",
    "published": "2026-09-04T07:00:00+00:00",
@@ -1919,6 +1989,22 @@
    "via": "bing_news"
   },
   {
+   "title": "Ion Video Ltd (LNNTF) Shareholder/Analyst Call Transcript",
+   "link": "https://seekingalpha.com/article/4921730-ion-video-ltd-lnntf-shareholder-analyst-call-transcript",
+   "published": "2026-07-14T00:00:00+00:00",
+   "snippet": "Well, good morning, everyone, and welcome. My name is Anthony Baker. I'm CEO of ION Video. Today, we're hosting this live Q&A to address the many questions we received from shareholders. Joining me ...",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Ion Video",
+   "link": "https://www.businessnews.com.au/Company/Ion-Video",
+   "published": "2026-04-05T01:43:00+00:00",
+   "snippet": "Get notifications in MyBN when activity occurs. Yes. Corporate subscriptions are available for teams and organisations, with discounted rates as user numbers increase. Pricing starts from $1,625 + GST ...",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
    "title": "Ion Video Stock Price History",
    "link": "https://www.investing.com/equities/firestrike-resources-ltd-historical-data",
    "published": "2026-11-14T16:00:00+00:00",
@@ -1927,11 +2013,19 @@
    "via": "bing_news"
   },
   {
-   "title": "Ion Video Ltd (LNNTF) Shareholder/Analyst Call Transcript",
-   "link": "https://seekingalpha.com/article/4921730-ion-video-ltd-lnntf-shareholder-analyst-call-transcript",
-   "published": "2026-07-14T00:00:00+00:00",
-   "snippet": "Well, good morning, everyone, and welcome. My name is Anthony Baker. I'm CEO of ION Video. Today, we're hosting this live Q&A to address the many questions we received from shareholders. Joining me ...",
+   "title": "Ion Video (IOV) Stock Split History",
+   "link": "https://www.investing.com/equities/firestrike-resources-ltd-historical-data-splits",
+   "published": "2026-01-19T16:00:00+00:00",
+   "snippet": "Explore the full Ion Video stock split history. Explore the IOV stock split dates, split ratios, and view how many times Ion Video has split its shares.",
    "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Ion Video Ltd (ASX:IOV)",
+   "link": "https://kalkinemedia.com/au/companies/asx-iov",
+   "published": "2026-09-17T17:00:00+00:00",
+   "snippet": "Suite 202, 234 George Street, Welcome to Kalkine Media Pty Ltd. website. Your website access and usage is governed by the applicable Terms of Use & Privacy Policy ...",
+   "query": "\"ASX: IOV\"",
    "via": "bing_news"
   },
   {
