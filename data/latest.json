@@ -1,5 +1,5 @@
 {
- "fetched_at_utc": "2026-12-18T21:33:30+00:00",
+ "fetched_at_utc": "2026-12-18T23:03:41+00:00",
  "melbourne_date": "2026-12-19",
  "price_yahoo": {
   "sessions": [
@@ -947,7 +947,7 @@
     }
    ],
    "price": 7301.33,
-   "market_time_utc": "2026-12-18T21:20+00:00",
+   "market_time_utc": "2026-12-18T21:40+00:00",
    "state": "closed",
    "exchange_tz": "America/New_York",
    "name": "S&P 500"
@@ -1041,7 +1041,7 @@
     }
    ],
    "price": 24888.18,
-   "market_time_utc": "2026-12-18T21:33+00:00",
+   "market_time_utc": "2026-12-18T22:15+00:00",
    "state": "closed",
    "exchange_tz": "America/New_York",
    "name": "Nasdaq"
@@ -1242,6 +1242,18 @@
    "enrich_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
+   "title": "ION signs US data centre trial with Falls Bridge Energy - IT Brief Australia",
+   "link": "https://itbrief.com.au/story/ion-signs-us-data-centre-trial-with-falls-bridge-energy",
+   "published": "2026-12-15T23:21:00+00:00",
+   "outlet": "IT Brief Australia",
+   "outlet_url": "https://itbrief.com.au",
+   "query": "\"ION Video\"",
+   "edition": "AU",
+   "via": "google_news",
+   "google_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTnZkNDJrejkyazhLbkxrYWpTUXBrRjUxdVNvdklwbHVhY0ZIZFVhNHFfdDNacmsxWk10YjduYWFsYTk0ZmlQd0IteXR1dF9PcGJ2ODVZXzROS3luMkZkTkNWc19UZlJVQlRQUWJOV0I2U3lUQzJHX0VCRWZPbnAyY3lSN3hUcTN5Z0QyWQ?oc=5",
+   "enrich_error": "HTTPError: HTTP Error 406: Not Acceptable"
+  },
+  {
    "title": "ION Video (ASX:IOV): ASX Listed Video Technology Group Targets Data Centres - Kalkine Media",
    "link": "https://kalkinemedia.com/au/stocks/artificial-intelligence/ion-video-asxiov-asx-listed-video-technology-group-targets-data-centres",
    "published": "2026-12-18T00:32:00+00:00",
@@ -1255,18 +1267,6 @@
    "published_meta": null,
    "author": null,
    "error_terms": []
-  },
-  {
-   "title": "ION signs US data centre trial with Falls Bridge Energy - IT Brief Australia",
-   "link": "https://itbrief.com.au/story/ion-signs-us-data-centre-trial-with-falls-bridge-energy",
-   "published": "2026-12-15T23:21:00+00:00",
-   "outlet": "IT Brief Australia",
-   "outlet_url": "https://itbrief.com.au",
-   "query": "\"ION Video\"",
-   "edition": "AU",
-   "via": "google_news",
-   "google_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTnZkNDJrejkyazhLbkxrYWpTUXBrRjUxdVNvdklwbHVhY0ZIZFVhNHFfdDNacmsxWk10YjduYWFsYTk0ZmlQd0IteXR1dF9PcGJ2ODVZXzROS3luMkZkTkNWc19UZlJVQlRQUWJOV0I2U3lUQzJHX0VCRWZPbnAyY3lSN3hUcTN5Z0QyWQ?oc=5",
-   "enrich_error": "HTTPError: HTTP Error 406: Not Acceptable"
   },
   {
    "title": "Ion Video Ltd (ASX:IOV) Shares Gain Nearly 9%, Launches US Data Centre Plans - Kalkine",
@@ -2339,10 +2339,34 @@
  "google_links_resolved": 30,
  "news_bing": [
   {
+   "title": "Ion Video explains the future of AI-powered content - ICYMI",
+   "link": "https://www.proactiveinvestors.com.au/companies/news/1092730/ion-video-explains-the-future-of-ai-powered-content-icymi-1092730.html",
+   "published": "2026-05-22T05:15:00+00:00",
+   "snippet": "Ion Video Ltd (ASX:IOV) earlier this week outlined how its patented programmable video technology could position the company at the centre of the next wave of AI-driven media transformation, with ...",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
    "title": "ION Video Launches Data Centre Commercialisation Program in the US",
    "link": "https://smallcaps.com.au/article/ion-video-launches-data-centre-commercialisation-program-in-the-us",
    "published": "2026-12-15T16:55:00+00:00",
    "snippet": "ION Video launches US commercialisation with a fully funded trial at a 1GW data centre, following efficiency gains in an AWS-backed test.",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Daily Special: Etherstack, ION Video, Native Mineral Resources, Buxton Resources, Talonx Resources",
+   "link": "https://www.sharecafe.com.au/2026/12/16/daily-special-etherstack-ion-video-native-mineral-resources-buxton-resources-talonx-resources/",
+   "published": "2026-12-15T17:42:00+00:00",
+   "snippet": "The Australian sharemarket extended its losses at midday on Wednesday, with the S&P/ASX 200 falling 118.2 points, or 1.34 per cent, to 8,720.10 at 12.05pm AEDT. All 11 sectors traded lower following a ...",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Ion Video restructures video to enable AI to supercharge its use",
+   "link": "https://itwire.com/business-it-news/data/ion-video-restructures-video-to-enable-ai-to-supercharge-its-use/",
+   "published": "2026-03-18T06:10:00+00:00",
+   "snippet": "Melbourne tech company Ion Video says it has solved one of the biggest structural limitations of the internet: video’s incompatibility with AI. The issue for AI is that it can analyse a video and ...",
    "query": "\"ION Video\"",
    "via": "bing_news"
   },
@@ -2357,30 +2381,6 @@
    "published_meta": "2026-12-16T01:03:59.395Z",
    "author": null,
    "error_terms": []
-  },
-  {
-   "title": "Daily Special: Etherstack, ION Video, Native Mineral Resources, Buxton Resources, Talonx Resources",
-   "link": "https://www.sharecafe.com.au/2026/12/16/daily-special-etherstack-ion-video-native-mineral-resources-buxton-resources-talonx-resources/",
-   "published": "2026-12-15T17:42:00+00:00",
-   "snippet": "The Australian sharemarket extended its losses at midday on Wednesday, with the S&P/ASX 200 falling 118.2 points, or 1.34 per cent, to 8,720.10 at 12.05pm AEDT. All 11 sectors traded lower following a ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
-   "title": "Ion Video explains the future of AI-powered content - ICYMI",
-   "link": "https://www.proactiveinvestors.com.au/companies/news/1092730/ion-video-explains-the-future-of-ai-powered-content-icymi-1092730.html",
-   "published": "2026-05-22T05:15:00+00:00",
-   "snippet": "Ion Video Ltd (ASX:IOV) earlier this week outlined how its patented programmable video technology could position the company at the centre of the next wave of AI-driven media transformation, with ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
-   "title": "Ion Video restructures video to enable AI to supercharge its use",
-   "link": "https://itwire.com/business-it-news/data/ion-video-restructures-video-to-enable-ai-to-supercharge-its-use/",
-   "published": "2026-03-18T06:10:00+00:00",
-   "snippet": "Melbourne tech company Ion Video says it has solved one of the biggest structural limitations of the internet: video’s incompatibility with AI. The issue for AI is that it can analyse a video and ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
   },
   {
    "title": "ION Video resets strategy, cuts liabilities and pushes towards AI commercialisation",
@@ -2428,6 +2428,14 @@
    "published": "2026-12-07T07:16:00+00:00",
    "snippet": "Ion Video rose 1.38% to AUD 0.735 on 7 December 2026, with 26,722 shares changing hands during the session. ION and CloudMates tested five editing requests on one football broadcast in a proof of ...",
    "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Ion Video Ltd (ASX:IOV)",
+   "link": "https://kalkinemedia.com/au/companies/asx-iov",
+   "published": "2026-09-17T17:00:00+00:00",
+   "snippet": "Suite 202, 234 George Street, Welcome to Kalkine Media Pty Ltd. website. Your website access and usage is governed by the applicable Terms of Use & Privacy Policy ...",
+   "query": "\"ASX: IOV\"",
    "via": "bing_news"
   },
   {
