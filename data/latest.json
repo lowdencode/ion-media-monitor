@@ -1,5 +1,5 @@
 {
- "fetched_at_utc": "2026-12-18T23:03:41+00:00",
+ "fetched_at_utc": "2026-12-18T23:35:28+00:00",
  "melbourne_date": "2026-12-19",
  "price_yahoo": {
   "sessions": [
@@ -1242,18 +1242,6 @@
    "enrich_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-   "title": "ION signs US data centre trial with Falls Bridge Energy - IT Brief Australia",
-   "link": "https://itbrief.com.au/story/ion-signs-us-data-centre-trial-with-falls-bridge-energy",
-   "published": "2026-12-15T23:21:00+00:00",
-   "outlet": "IT Brief Australia",
-   "outlet_url": "https://itbrief.com.au",
-   "query": "\"ION Video\"",
-   "edition": "AU",
-   "via": "google_news",
-   "google_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTnZkNDJrejkyazhLbkxrYWpTUXBrRjUxdVNvdklwbHVhY0ZIZFVhNHFfdDNacmsxWk10YjduYWFsYTk0ZmlQd0IteXR1dF9PcGJ2ODVZXzROS3luMkZkTkNWc19UZlJVQlRQUWJOV0I2U3lUQzJHX0VCRWZPbnAyY3lSN3hUcTN5Z0QyWQ?oc=5",
-   "enrich_error": "HTTPError: HTTP Error 406: Not Acceptable"
-  },
-  {
    "title": "ION Video (ASX:IOV): ASX Listed Video Technology Group Targets Data Centres - Kalkine Media",
    "link": "https://kalkinemedia.com/au/stocks/artificial-intelligence/ion-video-asxiov-asx-listed-video-technology-group-targets-data-centres",
    "published": "2026-12-18T00:32:00+00:00",
@@ -1305,18 +1293,6 @@
    "edition": "AU",
    "via": "google_news",
    "google_link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQbUp4cTcyV3JQMzBnZUg4aFV4OGV3THNNUDZSazlWeFVSSkZmRnFOakNGWXNtMDF3d1ZYeHZHZElkaEl5VUwyRmJsZFZFa3k3XzdscW10U1p4WFZLbmZLT2QzN0dFb25BbkN5djBPeUJQMXRZQmtKTFB1bElIOHc0N1EwRlNpeWtlMEdOc1BZQ09wZF9yaVozeV80RGNyU2Z6eVNXb3JyZjB0cFg2MHlhQWp2VWdMNjRPc0dtVVk3Z1FoQk1uYjNYcTMwM0NzZTgxNlpXZFBUT1pGYk41bUdEWmJmenREeHV3ejdIWDU5c3N3Zk41d0tVUzF2WDQ2MlNkRzJEOURFLUU3T2JVaFN2c1dwRWlxS3pLcmxjdDlBTGE3RUhVVUl2cVlpbzJKaThmaVE?oc=5",
-   "enrich_error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "title": "ION Video Launches US Data Centre Commercialisation with Falls Bridge Energy Trial and Livingston Group Partnership - Kalkine",
-   "link": "https://kalkine.com.au/news/announcements/ion-video-launches-us-data-centre-commercialisation-with-falls-bridge-energy-trial-and-livingston-group-partnership",
-   "published": "2026-12-15T23:15:02+00:00",
-   "outlet": "Kalkine",
-   "outlet_url": "https://kalkine.com.au",
-   "query": "\"ION Video\"",
-   "edition": "AU",
-   "via": "google_news",
-   "google_link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdTlOY2QtU1czWEdCVmNXSzFOci1QNnRJVDZUcTRBTF9XanJXbnVYckcyNE04VUtqSFJUNzNrbER5akdSVW40WUJaeHZ6UUI4UGUwb1Rod2NaYzJpTzYwYmRQRDdNek1jR3E1MGdrU0RlaWFERmJqenRoenNibm5GNENJX2hXTmc1blJmZTR1MVZWcngzbkhtT1M2UV9iaWZBNnU5VGZZUkZuaThIUkxxVTFwT3VzOC10VjJCekMybUJiYlRBOFhwOGh0WWM1dUdMbEVZSnZmN3dVLUM0aVV4bDgxRTVmckFqN1NCS3pn?oc=5",
    "enrich_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
@@ -1637,13 +1613,14 @@
   },
   {
    "title": "Dominic O'Hanlon | Non-Executive Director,Non-Executive Chairman | BikeExchange Limited - Market Index",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UdFBRNjNFUDR1OXFzbVBMN2tDNjNZMGdvSFRpQWpuRFRhc1dobWdtb21qY0RPVnZ0ZDZrRVpON0xWbkJGN1VVMk43TUhfWUdMRU5qbTNHcDJYczRUMGItMExHUWUwZWpCTTdJYQ?oc=5",
+   "link": "https://www.marketindex.com.au/asx/directors/dominic-ohanlon",
    "published": "2023-09-22T08:22:52+00:00",
    "outlet": "Market Index",
    "outlet_url": "https://www.marketindex.com.au",
    "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
    "edition": "AU",
-   "via": "google_news"
+   "via": "google_news",
+   "google_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UdFBRNjNFUDR1OXFzbVBMN2tDNjNZMGdvSFRpQWpuRFRhc1dobWdtb21qY0RPVnZ0ZDZrRVpON0xWbkJGN1VVMk43TUhfWUdMRU5qbTNHcDJYczRUMGItMExHUWUwZWpCTTdJYQ?oc=5"
   },
   {
    "title": "ASX Small Caps Weekly Form Guide - Stockhead",
@@ -1661,16 +1638,6 @@
    "published": "2019-03-11T07:00:00+00:00",
    "outlet": "Small Caps",
    "outlet_url": "https://smallcaps.com.au",
-   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
-   "edition": "AU",
-   "via": "google_news"
-  },
-  {
-   "title": "Giuseppe Joe Rinarelli | Chief Financial Officer,Company Secretary,Executive Director | Wingara Ag Ltd - Market Index",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53ZTVKNGNmMnV1REh6UU5odXZkSHhQS21ManRoamVoRmJTc2oyN0tTa0VVSDJkcDljNVhxTXNMNy1lSFljcTJpX1M1UXlTcmdxWEpkRVdUc1ZLWXlIMXpabVVWY0ZXT24xSTlrdHljUzk?oc=5",
-   "published": "2025-01-15T21:02:06+00:00",
-   "outlet": "Market Index",
-   "outlet_url": "https://www.marketindex.com.au",
    "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
    "edition": "AU",
    "via": "google_news"
@@ -1966,6 +1933,16 @@
    "via": "google_news"
   },
   {
+   "title": "Norwood Systems Initiates OpenSpan Paid Pilot Trial with Major UK Teleco Provider - Small Caps",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSGxUQXhZbmxMN25GVTByUE9pSXV2RFlmdEtqbzZmalNwRGZ5dFFZNjN6enc5bE1yS2owOGJCU2JHaXVURUVBY3RUcURsOHMyNTlLVTRMLU4wZUN4aXdTQklkUVU1ajBiV1JTMEFpM1RXT19CVDdldUVJMFNpVHhsQWdsYW4tcHZuWUJoMVJMVS16QmJoOUdoem41TENDN3hCUnkyN2d6OUdvcGFSOUpGTVRxa20?oc=5",
+   "published": "2026-06-16T07:00:00+00:00",
+   "outlet": "Small Caps",
+   "outlet_url": "https://smallcaps.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
    "title": "Oneview Healthcare secures agreement with Samsung to market digital bedside solution to US hospitals - smallcaps.com.au",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT2o5cG1ucXJsOWhuV3dlaFVrX0s2cTI5R182MTRWN3hncGU3QzNZRWFWNFRyekJDQ1FrWGw1dWp3UjZQS19hSXFOWVFiaVlpR3A2UEZFY01YUUxzYU9oYmVlcXB1S3duR2RpV2ZuM3RQMEtob0t4ZmZ5WUlodklsVjFhQUZ3dDJwZlRjOXBVM21GWnhZWG5rTnp6Z0lFUDhSTzc4eDZOVQ?oc=5",
    "published": "2021-02-02T08:00:00+00:00",
@@ -2019,6 +1996,16 @@
    "title": "Fatfish Group chases operational efficiencies with fintech restructure - Small Caps",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONE8wNUNTMktqNThtVmhQTXpWYUxGeTRwZ21UU3pZRmxwQVR3R0wza2JXem9BX29kLWd6Q3QxRTVPbmlELVc5QnVXTm5ZbDNPWWpqVVhzMElGM2VoU3RjTW1GZFpDNmVsdkI4SmNPdGlvSm9HLVR6bWp3WWpnaHpCSFZ0LXNTSjFSNHA1OWtDLWNWQnVMX1RXWEVidy1Dd3c?oc=5",
    "published": "2022-03-03T08:00:00+00:00",
+   "outlet": "Small Caps",
+   "outlet_url": "https://smallcaps.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Nuix Reports Strong 1H26 with Neo Growth and Linkurious Acquisition - Small Caps",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYVhmMzVSYmhKUU1mWVpwZmlBVkxYZm1HM2k5VzFMRl8wMkJCQTdlcnEwR3l0XzZwemlsc184WGVhN3pKSEZSaUdLYktfNlMwS1JJZlF5TTdpYWo4OW1VMy04bm42S0NFOFloNnRDMkdQVFROWnZ0QkdTNnNfangwZGtDUURGRUJ1elZhaGNBbl81TjI2c3lXdEhXVkQ3VlROM1E?oc=5",
+   "published": "2026-02-22T08:00:00+00:00",
    "outlet": "Small Caps",
    "outlet_url": "https://smallcaps.com.au",
    "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
@@ -2086,6 +2073,16 @@
    "via": "google_news"
   },
   {
+   "title": "Evening Wrap: ASX 200 sinks in Commodapocalypse – copper, iron ore and rare earths stocks hammered - Market Index",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVG5UYi1ITnNHWGNYTTNPUnl3dUNaMDYtdVVOWlV5SWMwZlppMnFaY0lZQTlXS2p3XzJBM1k3RXl5U3lFLS1OdVpiLUgtdEFOMWw0NEVpd1pnWnJsNEhKYXVuMThJYXkzOTgxWlJXY2Utb2ZzZTVvTk1mbi1VQWU5bEoyTm40X3dPQS1zZVVITTJmeDBYR0FFWlA3bjgxS2dwWUdnTW0wNk54M28?oc=5",
+   "published": "2026-11-17T08:00:00+00:00",
+   "outlet": "Market Index",
+   "outlet_url": "https://www.marketindex.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
    "title": "Orbital Corporation Locks Down $3.7m AATI Aircraft Support Contract in the US - Small Caps",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNXFDOGhOaFdCbXVUZTBhdnBIU0dUcTdhbXpvczZLV05wQTNhXy1mWjcyUC1pU056NkcxV2RPTk9YNEVJenlWUnlkWHRBZzRQZ0FhQWJoNHV6YlNTS0xBazZEbUlLcFNSVFdyUURmYWszS1JKQXZkTzF3YXhDT3IyVUtMR2t5NHoxa0VKV1NvRnRNWUFoT1JGSGhGR2pPUFFaV1NlR09POWM4VmtwOXZRME1IRTY?oc=5",
    "published": "2026-10-22T07:00:00+00:00",
@@ -2100,6 +2097,16 @@
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeHF0VFNZOHp0M205SGxoc2RGWUxQWGJsQ3VrZ2dGR1JtZGhBa1d0V3M4TVpqMXRUaTVBNlU4SGZhTWloSEdIZEhfSGpZUWZneXlPSlZZel93UXFRckZwV1BfNmJGWEpQNWRNblBXMDQwUVdVQXhCWjkwdW9yUk5NaVNmTnU5eWJiUy0tbkZFX0NzTG5pekNOUmVCOFJ1YVI3RXZmZ1dHaHk?oc=5",
    "published": "2026-10-05T07:00:00+00:00",
    "outlet": "Small Caps",
+   "outlet_url": "https://smallcaps.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Aurora Labs to start first stage of AL250 commercial printer build - smallcaps.com.au",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWE5xMzA0OXpWVE91NlRsamdQRW02OTlxTWE1RjZMbGdvcG1ZZ2puWFFiSkR3YmYzbUJjaEF6Z3M1Y0hFQlQyVzVxeDIyTUZGNEdtWE9wZkFUak9pTWJtVEpGbVBWQ2hBZVRadF9wX1ZuNUZYU2FFLVh3STliSTY0ZFJmQndDWVc4eVlTdm9zY1FVWDl6MjBkbw?oc=5",
+   "published": "2025-10-31T02:10:35+00:00",
+   "outlet": "smallcaps.com.au",
    "outlet_url": "https://smallcaps.com.au",
    "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
    "edition": "AU",
@@ -2176,16 +2183,6 @@
    "via": "google_news"
   },
   {
-   "title": "Evening Wrap: ASX 200 sinks in Commodapocalypse – copper, iron ore and rare earths stocks hammered - Market Index",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVG5UYi1ITnNHWGNYTTNPUnl3dUNaMDYtdVVOWlV5SWMwZlppMnFaY0lZQTlXS2p3XzJBM1k3RXl5U3lFLS1OdVpiLUgtdEFOMWw0NEVpd1pnWnJsNEhKYXVuMThJYXkzOTgxWlJXY2Utb2ZzZTVvTk1mbi1VQWU5bEoyTm40X3dPQS1zZVVITTJmeDBYR0FFWlA3bjgxS2dwWUdnTW0wNk54M28?oc=5",
-   "published": "2026-11-17T08:00:00+00:00",
-   "outlet": "Market Index",
-   "outlet_url": "https://www.marketindex.com.au",
-   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
-   "edition": "AU",
-   "via": "google_news"
-  },
-  {
    "title": "Adisyn Extends Graphene Patent Protection to Non-Metallic Surfaces - Small Caps",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObzFhTUc2aWZLMHlQTDhTVzg4TDdFbHM1aG90OVVIdGQ4VkZrakl0V01UUnYyUFh0NEZfTTltSmZWV2htaDRvUlpvQ2lBNk9kRkNhaHZWUURMV3dkLXY2X2Z6cmN0YW45S2RTQzUxSFdpZHV2M25YZ1J1X2NWUGR0ZlViT19lZ0lKZmo2WjRMR1RwQ1B3OVRHTEFLb0Y0RENG?oc=5",
    "published": "2026-09-13T07:00:00+00:00",
@@ -2201,6 +2198,16 @@
    "published": "2026-12-15T23:53:02+00:00",
    "outlet": "Sharecafe",
    "outlet_url": "https://www.sharecafe.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Intelicare to trial AI-driven platform in Bolton Clarke aged care facilities - smallcaps.com.au",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbkQxOTdIQkl0ajlqdU81U0hnMEpkV2dUM3gyY1JLWUN6dENCMXRBdWs1UkRFMTJKZGVtaXVub3FBN1JTdTgxVjR2dmU0NjNlZ3V2cTJWVm5DX0FPVk1ETEpnbFdPQVlCcTdRWTE2MWFLODBfQ01FaVBBVENneU95eHBBOFg5dG5wSFVRX001WVhkQ0NZVFNaWS03dzZCdEhIZm9IbEJB?oc=5",
+   "published": "2023-11-28T08:00:00+00:00",
+   "outlet": "smallcaps.com.au",
+   "outlet_url": "https://smallcaps.com.au",
    "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
    "edition": "AU",
    "via": "google_news"
@@ -2304,39 +2311,9 @@
    "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
    "edition": "AU",
    "via": "google_news"
-  },
-  {
-   "title": "Closing Bell: CSL investors lose lunch (and arvo tea) as energy stocks bolster ASX - Stockhead",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbF9aWTBtZFM5Q0NNRlEyOG1uc3ItZ1JpeERTdy1Fb0hsbXdqVUdrZ2Q4dExKQVJFMWRrQlNIWE9uaEdrT21KS0JFMjBNLWxmMVUyXzI1bWtoMERHeVlPZ3htaVB2UTJ6aDd6SG9mdFBsUUtGMG0telRSOV9oNURUcTVMMHl0VFdjUzUxYUV5MDhtaFVteklLXzFLa0hDSFFtNGhtZVNILUhSVThoQk9TOVZIUUZwYm8?oc=5",
-   "published": "2026-05-11T07:00:00+00:00",
-   "outlet": "Stockhead",
-   "outlet_url": "https://stockhead.com.au",
-   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
-   "edition": "AU",
-   "via": "google_news"
-  },
-  {
-   "title": "ASX Listed Companies Australia (Full List) - smallcaps.com.au",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JWE1LcGs2eEE4STB5NmVwRHltbk1Xd1FjSjVSdUFCZzdNNVQyQnBUM3VGbGJraWRBN3U3U21jVWV2dWViaWEzdTRpWWp2bWlaUGFBLXpkQXU?oc=5",
-   "published": "2023-07-27T19:24:36+00:00",
-   "outlet": "smallcaps.com.au",
-   "outlet_url": "https://smallcaps.com.au",
-   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
-   "edition": "AU",
-   "via": "google_news"
-  },
-  {
-   "title": "Rise and Shine: Everything you need to know before the ASX opens - Stockhead",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHJybjk5MUZubWxtejAzck9BTGJzdXYzV1o1Qmprbk5rS0ZxR3VrNXpwNWVQazN0M2UxODQ3RFR4a25JQ1BBUzBSRmQzaUdaT0c1MGVMY21nTVFLOXBiV2RoMU1CM0J1QzlnYVR2bzNpd3FRMllBXzhydXhDdDgxV09QdUZlZ1RNaVlyMzAtWGhnbEJaZ2M2dl9ibWtKQnM?oc=5",
-   "published": "2026-12-15T20:25:42+00:00",
-   "outlet": "Stockhead",
-   "outlet_url": "https://stockhead.com.au",
-   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
-   "edition": "AU",
-   "via": "google_news"
   }
  ],
- "google_links_resolved": 30,
+ "google_links_resolved": 29,
  "news_bing": [
   {
    "title": "Ion Video explains the future of AI-powered content - ICYMI",
@@ -2355,18 +2332,18 @@
    "via": "bing_news"
   },
   {
-   "title": "Daily Special: Etherstack, ION Video, Native Mineral Resources, Buxton Resources, Talonx Resources",
-   "link": "https://www.sharecafe.com.au/2026/12/16/daily-special-etherstack-ion-video-native-mineral-resources-buxton-resources-talonx-resources/",
-   "published": "2026-12-15T17:42:00+00:00",
-   "snippet": "The Australian sharemarket extended its losses at midday on Wednesday, with the S&P/ASX 200 falling 118.2 points, or 1.34 per cent, to 8,720.10 at 12.05pm AEDT. All 11 sectors traded lower following a ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
    "title": "Ion Video restructures video to enable AI to supercharge its use",
    "link": "https://itwire.com/business-it-news/data/ion-video-restructures-video-to-enable-ai-to-supercharge-its-use/",
    "published": "2026-03-18T06:10:00+00:00",
    "snippet": "Melbourne tech company Ion Video says it has solved one of the biggest structural limitations of the internet: video’s incompatibility with AI. The issue for AI is that it can analyse a video and ...",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Daily Special: Etherstack, ION Video, Native Mineral Resources, Buxton Resources, Talonx Resources",
+   "link": "https://www.sharecafe.com.au/2026/12/16/daily-special-etherstack-ion-video-native-mineral-resources-buxton-resources-talonx-resources/",
+   "published": "2026-12-15T17:42:00+00:00",
+   "snippet": "The Australian sharemarket extended its losses at midday on Wednesday, with the S&P/ASX 200 falling 118.2 points, or 1.34 per cent, to 8,720.10 at 12.05pm AEDT. All 11 sectors traded lower following a ...",
    "query": "\"ION Video\"",
    "via": "bing_news"
   },
@@ -2460,7 +2437,8 @@
    "published": "2026-12-16T04:43:00+00:00",
    "snippet": "Falls Bridge Energy will run a funded trial of ION technology at its 1GW West Virginia data centre campus.",
    "query": "\"Ion Video\" ASX shares",
-   "via": "bing_news"
+   "via": "bing_news",
+   "enrich_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "title": "This company has almost no revenue. So why are its shares up nearly 10 times?",
@@ -2501,7 +2479,7 @@
    "via": "fool_feed"
   }
  ],
- "articles_enriched": 15,
+ "articles_enriched": 14,
  "news_window": "3d",
  "reddit": null,
  "ratings": {
