@@ -1,5 +1,5 @@
 {
- "fetched_at_utc": "2026-12-25T23:33:02+00:00",
+ "fetched_at_utc": "2026-12-25T23:52:50+00:00",
  "melbourne_date": "2026-12-26",
  "price_yahoo": {
   "sessions": [
@@ -2259,14 +2259,6 @@
    "via": "bing_news"
   },
   {
-   "title": "ION Video (ASX:IOV): What Could the US Data Centre Trial Mean for Commercialisation?",
-   "link": "https://kalkine.com.au/news/technology/ion-video-asxiov-what-could-the-us-data-centre-trial-mean-for-commercialisation",
-   "published": "2026-12-18T10:55:00+00:00",
-   "snippet": "A November proof of concept funded by Amazon Web Services compared the production of video edits using identical underlying footage and computing resources. ION reported a 99.6% reduction in processor ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
    "title": "ION Video unlocks a new era of AI-driven video assembly",
    "link": "https://finance.yahoo.com/video/ion-video-unlocks-era-ai-024849090.html",
    "published": "2026-02-25T18:48:00+00:00",
@@ -2283,11 +2275,27 @@
    "via": "bing_news"
   },
   {
+   "title": "ION Video (ASX:IOV): What Could the US Data Centre Trial Mean for Commercialisation?",
+   "link": "https://kalkine.com.au/news/technology/ion-video-asxiov-what-could-the-us-data-centre-trial-mean-for-commercialisation",
+   "published": "2026-12-18T10:55:00+00:00",
+   "snippet": "A November proof of concept funded by Amazon Web Services compared the production of video edits using identical underlying footage and computing resources. ION reported a 99.6% reduction in processor ...",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
    "title": "Daily Special: Etherstack, ION Video, Native Mineral Resources, Buxton Resources, Talonx Resources",
    "link": "https://www.finnewsnetwork.com.au/archives/finance_news_network6373414.html",
    "published": "2026-12-16T04:48:00+00:00",
    "snippet": "ION Video launches US commercialisation program with funded data centre trial ION Video (ASX: IOV) has launched its US data centre commercialisation program, securing a fully funded trial with Falls ...",
    "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Ion Video Ltd (ASX:IOV)",
+   "link": "https://kalkinemedia.com/au/companies/asx-iov",
+   "published": "2026-09-17T17:00:00+00:00",
+   "snippet": "Suite 202, 234 George Street, Welcome to Kalkine Media Pty Ltd. website. Your website access and usage is governed by the applicable Terms of Use & Privacy Policy ...",
+   "query": "\"ASX: IOV\"",
    "via": "bing_news"
   },
   {
