@@ -1,6 +1,6 @@
 {
- "fetched_at_utc": "2026-12-27T23:43:22+00:00",
- "melbourne_date": "2026-12-28",
+ "fetched_at_utc": "2026-12-28T19:51:19+00:00",
+ "melbourne_date": "2026-12-29",
  "price_yahoo": {
   "sessions": [
    {
@@ -874,14 +874,6 @@
    "symbol": "^GSPC",
    "sessions": [
     {
-     "date": "2026-11-25",
-     "close": 7182.78
-    },
-    {
-     "date": "2026-11-27",
-     "close": 7297.49
-    },
-    {
      "date": "2026-11-30",
      "close": 7344.73
     },
@@ -956,25 +948,21 @@
     {
      "date": "2026-12-24",
      "close": 7430.93
+    },
+    {
+     "date": "2026-12-28",
+     "close": 7418.35
     }
    ],
-   "price": 7430.93,
-   "market_time_utc": "2026-12-24T18:41+00:00",
-   "state": "closed",
+   "price": 7418.35,
+   "market_time_utc": "2026-12-28T19:51+00:00",
+   "state": "open",
    "exchange_tz": "America/New_York",
    "name": "S&P 500"
   },
   "nasdaq": {
    "symbol": "^IXIC",
    "sessions": [
-    {
-     "date": "2026-11-25",
-     "close": 23585.8
-    },
-    {
-     "date": "2026-11-27",
-     "close": 24129.5
-    },
     {
      "date": "2026-11-30",
      "close": 24479.21
@@ -1050,11 +1038,15 @@
     {
      "date": "2026-12-24",
      "close": 25187.15
+    },
+    {
+     "date": "2026-12-28",
+     "close": 25071.7
     }
    ],
-   "price": 25187.15,
-   "market_time_utc": "2026-12-24T19:15+00:00",
-   "state": "closed",
+   "price": 25071.695,
+   "market_time_utc": "2026-12-28T19:51+00:00",
+   "state": "open",
    "exchange_tz": "America/New_York",
    "name": "Nasdaq"
   }
@@ -1187,14 +1179,6 @@
    "via": "bing_news"
   },
   {
-   "title": "ION Video Launches Data Centre Commercialisation Program in the US",
-   "link": "https://smallcaps.com.au/article/ion-video-launches-data-centre-commercialisation-program-in-the-us",
-   "published": "2026-12-15T16:55:00+00:00",
-   "snippet": "ION Video launches US commercialisation with a fully funded trial at a 1GW data centre, following efficiency gains in an AWS-backed test.",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
    "title": "Ion Video restructures video to enable AI to supercharge its use",
    "link": "https://itwire.com/business-it-news/data/ion-video-restructures-video-to-enable-ai-to-supercharge-its-use/",
    "published": "2026-03-18T06:10:00+00:00",
@@ -1203,9 +1187,17 @@
    "via": "bing_news"
   },
   {
+   "title": "ION Video Launches Data Centre Commercialisation Program in the US",
+   "link": "https://smallcaps.com.au/article/ion-video-launches-data-centre-commercialisation-program-in-the-us",
+   "published": "2026-12-15T16:55:00+00:00",
+   "snippet": "ION Video launches US commercialisation with a fully funded trial at a 1GW data centre, following efficiency gains in an AWS-backed test.",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
    "title": "ION Video resets strategy, cuts liabilities and pushes towards AI commercialisation",
-   "link": "https://au.finance.yahoo.com/news/ion-video-resets-strategy-cuts-001900174.html",
-   "published": "2026-02-26T16:19:00+00:00",
+   "link": "https://www.proactiveinvestors.com.au/companies/news/1088040/ion-video-resets-strategy-cuts-liabilities-and-pushes-towards-ai-commercialisation-1088040.html",
+   "published": "2026-02-27T03:19:00+00:00",
    "snippet": "Ion Video Ltd (ASX:IOV) has detailed a sweeping strategic reset in its CEO half-year report, repositioning the company as enabling infrastructure that makes video programmable for artificial ...",
    "query": "\"ION Video\"",
    "via": "bing_news"
@@ -1251,18 +1243,50 @@
    "via": "bing_news"
   },
   {
+   "title": "ION Video (ASX:IOV): What Could the US Data Centre Trial Mean for Commercialisation?",
+   "link": "https://kalkine.com.au/news/technology/ion-video-asxiov-what-could-the-us-data-centre-trial-mean-for-commercialisation",
+   "published": "2026-12-18T10:55:00+00:00",
+   "snippet": "A November proof of concept funded by Amazon Web Services compared the production of video edits using identical underlying footage and computing resources. ION reported a 99.6% reduction in processor ...",
+   "query": "\"ASX: IOV\"",
+   "via": "bing_news"
+  },
+  {
    "title": "Ion Video Ltd (ASX:IOV) Share Price & Stock News",
    "link": "https://kalkinemedia.com/au/companies/asx-iov",
-   "published": "2026-09-17T17:00:00+00:00",
+   "published": "2026-12-23T16:00:00+00:00",
    "snippet": "Get the live IOV share price, latest (ASX:IOV) stock news, charts, dividends and financials for Ion Video Ltd. Track market cap, 52-week range and peers.",
    "query": "\"ASX: IOV\"",
    "via": "bing_news"
   },
   {
-   "title": "ION Video (ASX:IOV): What Could the US Data Centre Trial Mean for Commercialisation?",
-   "link": "https://kalkine.com.au/news/technology/ion-video-asxiov-what-could-the-us-data-centre-trial-mean-for-commercialisation",
-   "published": "2026-12-18T10:55:00+00:00",
-   "snippet": "A November proof of concept funded by Amazon Web Services compared the production of video edits using identical underlying footage and computing resources. ION reported a 99.6% reduction in processor ...",
+   "title": "ION Video (ASX:IOV) Shares Climb as US Commercialisation Program Begins",
+   "link": "https://kalkine.com.au/news/growth-stocks/ion-video-asxiov-shares-climb-as-us-commercialisation-program-begins",
+   "published": "2026-12-21T05:30:00+00:00",
+   "snippet": "ION Video Limited (ASX:IOV) traded 5.23% higher at AUD 0.805 on 21 December 2026. The video technology developer has outlined a US commercialisation program that brings its patented video ...",
+   "query": "\"ASX: IOV\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "This company has almost no revenue. So why are its shares up nearly 10 times?",
+   "link": "https://www.fool.com.au/2026/11/17/this-company-has-almost-no-revenue-so-why-are-its-shares-up-nearly-10x/",
+   "published": "2026-11-17T04:43:00+00:00",
+   "snippet": "Junior ASX technology company Ion Video Ltd (ASX: IOV) has surged past a $100 million valuation after a proof of concept of its technology showed positive results. Ion shares traded as high as 98.5 ...",
+   "query": "\"ASX: IOV\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Meta and Alphabet show interest in Australian tech company Ion",
+   "link": "https://itwire.com/channel-news/meta-and-alphabet-show-interest-in-australian-tech-company-ion",
+   "published": "2026-04-13T09:56:00+00:00",
+   "snippet": "COMPANY ANNOUNCEMENT: Australian technology company Ion Video (ASX IOV) is in discussions with two of the world’s largest tech companies – Meta and Alphabet – about its ground-breaking video ...",
+   "query": "\"ASX: IOV\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Ion Video Ltd (ASX: IOV) Share Price and News",
+   "link": "https://www.fool.com.au/tickers/asx-iov/",
+   "published": "2026-11-16T17:43:00+00:00",
+   "snippet": "Mr Dominic John O'Hanlon Non-Executive Director Aug 2026 Mr Hanlon is a technology executive and company director with more than 30 years experience. He was previously Managing Director and CEO of ...",
    "query": "\"ASX: IOV\"",
    "via": "bing_news"
   },
@@ -1275,26 +1299,10 @@
    "via": "bing_news"
   },
   {
-   "title": "ION Video (ASX:IOV) Shares Climb as US Commercialisation Program Begins",
-   "link": "https://kalkine.com.au/news/growth-stocks/ion-video-asxiov-shares-climb-as-us-commercialisation-program-begins",
-   "published": "2026-12-21T05:30:00+00:00",
-   "snippet": "ION Video Limited (ASX:IOV) traded 5.23% higher at AUD 0.805 on 21 December 2026. The video technology developer has outlined a US commercialisation program that brings its patented video ...",
-   "query": "\"Ion Video\" ASX shares",
-   "via": "bing_news"
-  },
-  {
    "title": "Ion Video Ltd (ASX:IOV) Shares Gain Nearly 9%, Launches US Data Centre Plans",
    "link": "https://kalkine.com.au/news/technology/ion-video-ltd-asxiov-shares-gain-nearly-9-launches-us-data-centre-plans",
    "published": "2026-12-16T04:43:00+00:00",
    "snippet": "Falls Bridge Energy will run a funded trial of ION technology at its 1GW West Virginia data centre campus.",
-   "query": "\"Ion Video\" ASX shares",
-   "via": "bing_news"
-  },
-  {
-   "title": "This company has almost no revenue. So why are its shares up nearly 10 times?",
-   "link": "https://www.fool.com.au/2026/11/17/this-company-has-almost-no-revenue-so-why-are-its-shares-up-nearly-10x/",
-   "published": "2026-11-17T04:43:00+00:00",
-   "snippet": "Junior ASX technology company Ion Video Ltd (ASX: IOV) has surged past a $100 million valuation after a proof of concept of its technology showed positive results. Ion shares traded as high as 98.5 ...",
    "query": "\"Ion Video\" ASX shares",
    "via": "bing_news"
   }
@@ -1336,7 +1344,7 @@
   "Morningstar": {
    "url": "https://www.morningstar.com.au/investments/security/asx/IOV",
    "status": 200,
-   "text_len": 3798,
+   "text_len": 3812,
    "title": "Ion Video Ltd (asx:IOV) Share Price | Morningstar",
    "snippets": [
     "rket news and analysis Australian Market News US Market News ASX Today How to invest in stocks? Stocks News & Analysis stocks Woolworths: Morningstar analysts assess full impact of cyberattacks Online shopping offline over key Christmas trading period. Johannes Faul, CFA | 20 December 2026 stocks 3 ASX small cap stocks with moats These shares have sustainable competitive advantages and are trading",
@@ -1402,7 +1410,7 @@
   {
    "source": "google_news",
    "ok": false,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "source": "bing_news",
