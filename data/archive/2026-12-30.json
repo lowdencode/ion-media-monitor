@@ -1,16 +1,8 @@
 {
- "fetched_at_utc": "2026-12-29T19:51:48+00:00",
+ "fetched_at_utc": "2026-12-30T00:57:06+00:00",
  "melbourne_date": "2026-12-30",
  "price_yahoo": {
   "sessions": [
-   {
-    "date": "2026-09-29",
-    "open": 0.4000000059604645,
-    "high": 0.4050000011920929,
-    "low": 0.38999998569488525,
-    "close": 0.4,
-    "volume": 97131
-   },
    {
     "date": "2026-09-30",
     "open": 0.4000000059604645,
@@ -516,17 +508,17 @@
     "volume": 33525
    },
    {
-    "date": "2026-12-29",
-    "open": 0.800000011920929,
-    "high": 0.8199999928474426,
-    "low": 0.800000011920929,
-    "close": 0.805,
-    "volume": 33525
+    "date": "2026-12-30",
+    "open": 0.8100000023841858,
+    "high": 0.8100000023841858,
+    "low": 0.8100000023841858,
+    "close": 0.81,
+    "volume": 877
    }
   ],
   "meta": {
-   "regularMarketPrice": 0.805,
-   "regularMarketTime": 1798520240,
+   "regularMarketPrice": 0.81,
+   "regularMarketTime": 1798590795,
    "previousClose": null,
    "chartPreviousClose": 0.4,
    "fiftyTwoWeekHigh": 0.985,
@@ -616,13 +608,13 @@
      "close": 9026.9
     },
     {
-     "date": "2026-12-29",
-     "close": 9078.0
+     "date": "2026-12-30",
+     "close": 9046.2
     }
    ],
-   "price": 9078.0,
-   "market_time_utc": "2026-12-29T06:01+00:00",
-   "state": "closed",
+   "price": 9046.2,
+   "market_time_utc": "2026-12-30T00:36+00:00",
+   "state": "open",
    "exchange_tz": "Australia/Sydney",
    "name": "ASX 200"
   },
@@ -706,13 +698,13 @@
      "close": 2084.8
     },
     {
-     "date": "2026-12-29",
-     "close": 2117.1
+     "date": "2026-12-30",
+     "close": 2104.7
     }
    ],
-   "price": 2117.1,
-   "market_time_utc": "2026-12-29T06:01+00:00",
-   "state": "closed",
+   "price": 2104.7,
+   "market_time_utc": "2026-12-30T00:36+00:00",
+   "state": "open",
    "exchange_tz": "Australia/Sydney",
    "name": "ASX tech"
   },
@@ -796,13 +788,13 @@
      "close": 3268.7
     },
     {
-     "date": "2026-12-29",
-     "close": 3282.3
+     "date": "2026-12-30",
+     "close": 3256.9
     }
    ],
-   "price": 3282.3,
-   "market_time_utc": "2026-12-29T06:01+00:00",
-   "state": "closed",
+   "price": 3256.9,
+   "market_time_utc": "2026-12-30T00:36+00:00",
+   "state": "open",
    "exchange_tz": "Australia/Sydney",
    "name": "Small Ords"
   },
@@ -891,12 +883,12 @@
     },
     {
      "date": "2026-12-29",
-     "close": 7390.13
+     "close": 7393.4
     }
    ],
-   "price": 7390.13,
-   "market_time_utc": "2026-12-29T19:51+00:00",
-   "state": "open",
+   "price": 7393.4,
+   "market_time_utc": "2026-12-29T21:36+00:00",
+   "state": "closed",
    "exchange_tz": "America/New_York",
    "name": "S&P 500"
   },
@@ -985,12 +977,12 @@
     },
     {
      "date": "2026-12-29",
-     "close": 24916.15
+     "close": 24936.33
     }
    ],
-   "price": 24916.15,
-   "market_time_utc": "2026-12-29T19:51+00:00",
-   "state": "open",
+   "price": 24936.332,
+   "market_time_utc": "2026-12-29T22:15+00:00",
+   "state": "closed",
    "exchange_tz": "America/New_York",
    "name": "Nasdaq"
   }
@@ -999,26 +991,26 @@
   "dateListed": "2011-07-26",
   "displayName": "ION VIDEO LTD",
   "priceAsk": 0.85,
-  "priceBid": 0.8,
-  "priceChange": 0.015000000000000013,
-  "priceChangePercent": 1.8987341772151916,
-  "priceLast": 0.805,
+  "priceBid": 0.81,
+  "priceChange": 0.0050000000000000044,
+  "priceChangePercent": 0.6211180124223608,
+  "priceLast": 0.81,
   "sector": "Information Technology",
   "industryGroup": "Software & Services",
   "securityType": 1,
   "symbol": "IOV",
-  "volume": 33525,
+  "volume": 877,
   "xid": "35079877",
-  "marketCap": 111763168,
+  "marketCap": 113885253,
   "statusCode": "RE"
  },
  "asx_key_stats": {
   "isin": "AU0000440992",
   "priceAsk": 0.85,
-  "priceBid": 0.8,
-  "priceClose": 0.79,
-  "priceDayHigh": 0.8200000000000001,
-  "priceDayLow": 0.8,
+  "priceBid": 0.81,
+  "priceClose": 0.805,
+  "priceDayHigh": 0.81,
+  "priceDayLow": 0.81,
   "priceFiftyTwoWeekHigh": 0.985,
   "priceFiftyTwoWeekLow": 0.15,
   "volumeAverage": 87251.388235,
@@ -1119,6 +1111,16 @@
    "published_meta": null,
    "author": null,
    "error_terms": []
+  },
+  {
+   "title": "IonQ stock skyrockets 16% after major Wall Street milestone - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1VXUW9qUTJkcGVVNmFHVFFaMTFVaWozNjFRLWtiNmdWVkRRX1JVMnVkZ2NOVjRpNDFPRFJqRTJncXhwcU92OXZPWWtGd2VzczlIQ2RGUV96amxLQlNuUzh1ajZCRXpfdTh6SVBaZ2NRcGQ4N0tmRDRnWXQ1UW50aF8yUXZGUQ?oc=5",
+   "published": "2026-12-29T22:03:00+00:00",
+   "outlet": "Yahoo Finance Australia",
+   "outlet_url": "https://au.finance.yahoo.com",
+   "query": "\"ION Video\"",
+   "edition": "AU",
+   "via": "google_news"
   },
   {
    "title": "Ion Video Ltd (ASX:IOV) ASX Announcements - Market Index",
@@ -1519,6 +1521,16 @@
    "via": "google_news"
   },
   {
+   "title": "Comms Group Delivers Record 1H FY26 Result, Reiterates Guidance - smallcaps.com.au",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTFhqckNodHlqZkk0NnBUaXdzLTlaYkZUYWJjZV9aTmY4SjhlMHl6WGJSc2F6MGp5R2VWUXZ3dXVkT1VHNDVxc2RIS0FWanpWSUNteFZUX3ZNTkxUV3ZoNEJrdzFfQUQ1RDRydzE2ZDdxTDc3d29Rc1U1WHNpb2hIVnNGVklUbUNFX2xiamJPTHhPMUlzOVNsYnItNA?oc=5",
+   "published": "2026-02-24T08:00:00+00:00",
+   "outlet": "smallcaps.com.au",
+   "outlet_url": "https://smallcaps.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
    "title": "SiteMinder Lifts Profitability on Accelerated Smart Platform Growth - smallcaps.com.au",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbEhIQlMwTktNS2wwYjZ6bENSZkJmTFVGWEttdGowVVNraDM3c1JQcVlTTXpSMFVFaDJVTERoMHp5dHlVNXlWeXNJU2d1dXd0NzdiOEZPYVkzVC1ZbXdzc2h4Y0t4OTVpNnVkRnFhWEE3LXQyUlVKU3l0dDQ5YlJkYnQ3V01Ba096WGl6Y2tUdVpic3Z6cV9QSnlsUWhEOVY3Y3c?oc=5",
    "published": "2026-08-24T07:00:00+00:00",
@@ -1779,20 +1791,10 @@
    "via": "google_news"
   },
   {
-   "title": "Daily Special: Jade Gas Holdings, EBR Systems, KGL Resources, DeSoto Resources, Clara Resources - Sharecafe",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wUjFwUndmOThsdWI4UGJtYmVlTnJDcVgwdk1qZDhyLVRIY0lCRGVMbUJwRlpKa1F4TDR0T0hLRmhjME42NGFIYk5zM2hKM1RCWkxOUDVDSUdBbExfaVE?oc=5",
-   "published": "2024-12-23T03:15:00+00:00",
-   "outlet": "Sharecafe",
-   "outlet_url": "https://www.sharecafe.com.au",
-   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
-   "edition": "AU",
-   "via": "google_news"
-  },
-  {
-   "title": "Edtech specialist Keypath Education to be acquired by Sterling Partners - smallcaps.com.au",
+   "title": "Edtech specialist Keypath Education to be acquired by Sterling Partners - Small Caps",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWhpUkJva2p6U3p5ZjA1YUwtNHgySFhRZXJDcm8xQWRTbkdadGN0Q0Nrb1UwRElMN0M4bWt5NmJ5MFVsMlJJcnJwdU56VVgzemhXSUd4LUstSkN4ck1HeUhoVEtJc25tZksxdHB6QW5pMmIwZ2Y3OHVxTDgzRldfZ0sxdlVjNXJBaVFXTFRJOUFhbUE5a19Ncl9ROA?oc=5",
    "published": "2024-05-24T07:00:00+00:00",
-   "outlet": "smallcaps.com.au",
+   "outlet": "Small Caps",
    "outlet_url": "https://smallcaps.com.au",
    "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
    "edition": "AU",
@@ -1959,16 +1961,6 @@
    "via": "google_news"
   },
   {
-   "title": "K-TIG adds former Bapcor CEO to board of directors - smallcaps.com.au",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTXhiWFNRUTZaUW1EN0pEaDFaeXpoSHAxblN4QXlqOG03Vm10U2NQT3luOHkzQy1OZVE4ZlZRb2t1Vk1iNWNFRVZjUHo4ZDBWSHhkV2xMNTdaWG1TdnBHN2V4ZV9SRzJmYzd4RkhrTF9TQ2ZFUkhmYW1QMlBOVkVQdEIzTlo1UnM?oc=5",
-   "published": "2022-03-22T07:00:00+00:00",
-   "outlet": "smallcaps.com.au",
-   "outlet_url": "https://smallcaps.com.au",
-   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
-   "edition": "AU",
-   "via": "google_news"
-  },
-  {
    "title": "K2fly board, major shareholders endorse $38m buyout offer from Accel-KKR - Small Caps",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR3BfUkxiOXpVcTcyREN5Zm5QdDh0eFZFemhWYks1Wi1pRF9DRDEwZV92NjV1RmFLeXduT3p4MzNUR3dkR2k3ZmNKSFVyZWJXaWtCVzk4aVpsVDFjUWJaT1RoandOWXY5QXMwTy1Ec0lBdENwNURvNDl5cTJTaDlyNWJRaDNWem1qWVpaZHJQRzAtcHFoWVpjd19B?oc=5",
    "published": "2024-06-21T07:00:00+00:00",
@@ -2034,6 +2026,16 @@
    "published": "2026-07-21T07:00:00+00:00",
    "outlet": "Small Caps",
    "outlet_url": "https://smallcaps.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
+   "title": "Daily Special: Jade Gas Holdings, EBR Systems, KGL Resources, DeSoto Resources, Clara Resources - Sharecafe",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wUjFwUndmOThsdWI4UGJtYmVlTnJDcVgwdk1qZDhyLVRIY0lCRGVMbUJwRlpKa1F4TDR0T0hLRmhjME42NGFIYk5zM2hKM1RCWkxOUDVDSUdBbExfaVE?oc=5",
+   "published": "2024-12-23T03:15:00+00:00",
+   "outlet": "Sharecafe",
+   "outlet_url": "https://www.sharecafe.com.au",
    "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
    "edition": "AU",
    "via": "google_news"
@@ -2162,6 +2164,14 @@
    "via": "bing_news"
   },
   {
+   "title": "Ion Video explains the future of AI-powered content - ICYMI",
+   "link": "https://www.proactiveinvestors.com.au/companies/news/1092730/ion-video-explains-the-future-of-ai-powered-content-icymi-1092730.html",
+   "published": "2026-05-22T05:15:00+00:00",
+   "snippet": "Ion Video Ltd (ASX:IOV) earlier this week outlined how its patented programmable video technology could position the company at the centre of the next wave of AI-driven media transformation, with ...",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
    "title": "Ion Video restructures video to enable AI to supercharge its use",
    "link": "https://itwire.com/business-it-news/data/ion-video-restructures-video-to-enable-ai-to-supercharge-its-use/",
    "published": "2026-03-18T06:10:00+00:00",
@@ -2174,14 +2184,6 @@
    "link": "https://kalkinemedia.com/au/stocks/artificial-intelligence/ion-video-asxiov-asx-listed-video-technology-group-takes-its-ai-test-to-us-data-centres",
    "published": "2026-12-21T03:24:00+00:00",
    "snippet": "The commercialisation program centres on a trial with Falls Bridge Energy, which operates a gigawatt-scale campus in West Virginia.",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
-   "title": "Ion Video explains the future of AI-powered content - ICYMI",
-   "link": "https://www.proactiveinvestors.com.au/companies/news/1092730/ion-video-explains-the-future-of-ai-powered-content-icymi-1092730.html",
-   "published": "2026-05-22T05:15:00+00:00",
-   "snippet": "Ion Video Ltd (ASX:IOV) earlier this week outlined how its patented programmable video technology could position the company at the centre of the next wave of AI-driven media transformation, with ...",
    "query": "\"ION Video\"",
    "via": "bing_news"
   },
@@ -2202,18 +2204,18 @@
    "via": "bing_news"
   },
   {
-   "title": "ION Video unlocks a new era of AI-driven video assembly",
-   "link": "https://finance.yahoo.com/video/ion-video-unlocks-era-ai-024849090.html",
-   "published": "2026-02-25T18:48:00+00:00",
-   "snippet": "ION Video founder and Head of Innovation Finbar O'Hanlon talked with Proactive about the company's patented video virtualisation technology and how it aims to unlock a new era of AI-driven video ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
    "title": "ION Video clears debt after converting $2.65 million in notes",
    "link": "https://au.finance.yahoo.com/news/ion-video-clears-debt-converting-014500133.html",
    "published": "2026-05-18T18:45:00+00:00",
    "snippet": "Ion Video Ltd (ASX:IOV) has eliminated all outstanding debt after exercising its right to convert the remaining $2.65 million in convertible notes into fully paid shares. The conversion, completed at ...",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "ION Video unlocks a new era of AI-driven video assembly",
+   "link": "https://finance.yahoo.com/video/ion-video-unlocks-era-ai-024849090.html",
+   "published": "2026-02-25T18:48:00+00:00",
+   "snippet": "ION Video founder and Head of Innovation Finbar O'Hanlon talked with Proactive about the company's patented video virtualisation technology and how it aims to unlock a new era of AI-driven video ...",
    "query": "\"ION Video\"",
    "via": "bing_news"
   },
@@ -2274,7 +2276,36 @@
    "via": "bing_news"
   }
  ],
- "news_fool": null,
+ "news_fool": [
+  {
+   "title": "This company has almost no revenue. So why are its shares up nearly 10 times?",
+   "link": "https://www.fool.com.au/2026/11/17/this-company-has-almost-no-revenue-so-why-are-its-shares-up-nearly-10x/",
+   "published": "2026-11-17T01:43:43+00:00",
+   "outlet": "The Motley Fool",
+   "via": "fool_feed"
+  },
+  {
+   "title": "ASX stock of the day: Linius (ASX:LNU) share price blasts up 30% on product debut",
+   "link": "https://www.fool.com.au/2020/12/08/asx-stock-of-the-day-linius-asxlnu-share-price-blasts-up-30-on-product-debut/",
+   "published": "2020-12-08T04:38:54+00:00",
+   "outlet": "The Motley Fool",
+   "via": "fool_feed"
+  },
+  {
+   "title": "These 3 small cap ASX shares are posting strong gains on Wednesday",
+   "link": "https://www.fool.com.au/2018/10/03/these-3-small-cap-asx-shares-are-posting-strong-gains-on-wednesday/",
+   "published": "2018-10-03T02:59:00+00:00",
+   "outlet": "The Motley Fool",
+   "via": "fool_feed"
+  },
+  {
+   "title": "This fund manager believes a bubble is brewing among small-cap tech stocks",
+   "link": "https://www.fool.com.au/2018/01/14/this-fund-manager-believes-a-bubble-is-brewing-among-small-cap-tech-stocks/",
+   "published": "2018-01-13T21:09:59+00:00",
+   "outlet": "The Motley Fool",
+   "via": "fool_feed"
+  }
+ ],
  "articles_enriched": 2,
  "news_window": "3d",
  "reddit": null,
@@ -2282,7 +2313,7 @@
   "Morningstar": {
    "url": "https://www.morningstar.com.au/investments/security/asx/IOV",
    "status": 200,
-   "text_len": 3804,
+   "text_len": 3810,
    "title": "Ion Video Ltd (asx:IOV) Share Price | Morningstar",
    "snippets": [
     "rket news and analysis Australian Market News US Market News ASX Today How to invest in stocks? Stocks News & Analysis stocks Woolworths: Morningstar analysts assess full impact of cyberattacks Online shopping offline over key Christmas trading period. Johannes Faul, CFA | 20 December 2026 stocks 3 ASX small cap stocks with moats These shares have sustainable competitive advantages and are trading",
@@ -2297,8 +2328,8 @@
    "title": "Ion Video Ltd (ASX:IOV) Share Price - Market Index",
    "snippets": [
     "Sound Commodities Iron Ore Crude Oil Gold Silver Copper Lithium Uranium Popular Pages List of ASX Companies Highest Dividend Yield Upcoming Dividends Broker Consensus ASX Announcements Director Transactions ASX Sectors ASX ETFs ASX Short Sale Data TMX Funds Australian Dollar Plans & Portfolios ASX Top 5 Portfolio Stock Scores Free & Supporter Plans Ion Video Ltd (IOV) HALTED SUSPENDED ___ : ___ · ",
-    "T). More about TMX Live pricing. OK, got it 0.00 0.00 ( 0.00 ) VOLUME DIV YIELD PE RATIO 1 YR RETURN 52 WEEK RANGE 1 YR RETURN Key Information SECTOR RANK 66 of 255 ASX RANK 969 of 2,358 Overview Financials Stock Scores NEW News Announcements Overview Financials Stock Scores NEW News Announcements IOV ASX Chart Snapshot ION Video Limited (ASX: IOV) is an infrastructure company that has developed p",
-    "1 Week 1 Month 2026 YTD 1 Year vs Sector (1yr) - vs ASX 200 (1yr) +298.46% Size Market Cap Excludes mandatory escrowed shares and foreign shares. ASX Rank 969 of 2,358 Sector Rank 66 of 255 Key Fundamentals Shares Issued Sector Technology Similar Companies - EPS -$0.051 DPS $0.00 Book Value Per Share $0.006 Broker Consensus IOV is not covered by a major broker, or data from most recent compilation",
+    "T). More about TMX Live pricing. OK, got it 0.00 0.00 ( 0.00 ) VOLUME DIV YIELD PE RATIO 1 YR RETURN 52 WEEK RANGE 1 YR RETURN Key Information SECTOR RANK 66 of 255 ASX RANK 968 of 2,356 Overview Financials Stock Scores NEW News Announcements Overview Financials Stock Scores NEW News Announcements IOV ASX Chart Snapshot ION Video Limited (ASX: IOV) is an infrastructure company that has developed p",
+    "1 Week 1 Month 2026 YTD 1 Year vs Sector (1yr) - vs ASX 200 (1yr) +436.18% Size Market Cap Excludes mandatory escrowed shares and foreign shares. ASX Rank 968 of 2,356 Sector Rank 66 of 255 Key Fundamentals Shares Issued Sector Technology Similar Companies - EPS -$0.051 DPS $0.00 Book Value Per Share $0.006 Broker Consensus IOV is not covered by a major broker, or data from most recent compilation",
     " Holder Notices Company Administration Non-Procedural Admission to Official List AGMs ASX Queries Capital Raises & Escrow Director Transactions Share Buy-Backs Trading Halts Price Sensitive only << < 1 2 3 4 5 > >> Corporate Overview Corporate Details Head Office Melbourne VIC 3000 Website www.ion.video Registry Automic Group Auditor William Buck Date Listed 26 Jul 2011 Upcoming Calendar (Forecast",
     "Issued 1,500,000 $0.72 $1,080,000 Issue of securities 30/11/26 Clark Kirby Issued 1,000,000 $0.72 $720,000 Issue of securities 14/09/26 Anthony Baker Sell +1,000,000 $0.395 ($395,000) As advised by the company 14/09/26 Brent Jones Sell +1,000,000 $0.395 ($395,000) As advised by the company 03/08/26 Brent Jones Issued 186,666 $0.40 $74,666 Exercise of options 03/08/26 Brent Jones Exercise 186,666 $",
     " $0.365 $64,360 Off-market transfer 21/05/26 Anthony Baker Exercise 1,127,419 $1.22 $1,374,622 Conversion of convertible notes 21/05/26 Anthony Baker Buy +13,746,221 $0.10 $1,374,622 Conversion of convertible notes 21/05/26 Brent Jones Transfer 246,000 $0.365 $89,790 Off-market transfer 21/05/26 Brent Jones Buy +11,586,677 $0.153 $1,768,308 Conversion of convertible notes 21/05/26 Brent Jones Exer",
@@ -2359,8 +2390,7 @@
   },
   {
    "source": "fool_feed",
-   "ok": false,
-   "error": "TimeoutError: The read operation timed out"
+   "ok": true
   },
   {
    "source": "article_enrich",
