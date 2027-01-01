@@ -1,5 +1,5 @@
 {
- "fetched_at_utc": "2027-01-01T00:55:45+00:00",
+ "fetched_at_utc": "2027-01-01T01:21:27+00:00",
  "melbourne_date": "2027-01-01",
  "price_yahoo": {
   "sessions": [
@@ -1372,6 +1372,16 @@
    "via": "google_news"
   },
   {
+   "title": "Lunch Wrap: ASX ends year with a whimper as Woolies swallows $1bn cyber pill - Stockhead",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYkEwT3R3dWdvLTZ2dXcwN1lialE4SnhTYy0yQjJ6ZnpzZTB1cmh3bWZFcVdkYWhLcWNYRGVOQjVlSXVWYzRHOC02NmlISUh6S0ZGSm9TNnUxcVpvOTlIWG5QU2t5UG1oNTVydEdJSWRvaHdXSmJZdTV4VHFmWHp4QlhWU1AyRlpXMnFxcVpIbEpWcUY5NFJZXzBpUnFMRndKRXluOHFnOXU?oc=5",
+   "published": "2026-12-31T01:01:35+00:00",
+   "outlet": "Stockhead",
+   "outlet_url": "https://stockhead.com.au",
+   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
+   "edition": "AU",
+   "via": "google_news"
+  },
+  {
    "title": "ION Video Launches Data Centre Commercialisation Program in the US - Small Caps",
    "link": "https://smallcaps.com.au/article/ion-video-launches-data-centre-commercialisation-program-in-the-us",
    "published": "2026-12-15T08:00:00+00:00",
@@ -2326,16 +2336,6 @@
    "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
    "edition": "AU",
    "via": "google_news"
-  },
-  {
-   "title": "Felix Group to Boost SaaS Offerings with $12 Million Nexvia Acquisition - smallcaps.com.au",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVEFsNk1IWjFNQTF1MGs1TjBUZTRkTEtRb21femZqQndEdDZmc1dkdFU5YnVSbVlJOGJIcEt3WS1nc25maU1EQ29kcHQ1bWpJTDlULUVfZm8wR19UN0VoUGVuZkJ3R1d6WVRzXzRXWFIzR1J0MkllM1N5N3l4TnNmeEFnN0tkZVVDMU44YQ?oc=5",
-   "published": "2025-08-19T07:00:00+00:00",
-   "outlet": "smallcaps.com.au",
-   "outlet_url": "https://smallcaps.com.au",
-   "query": "\"Ion Video\" (site:stockhead.com.au OR site:fool.com.au OR site:marketindex.com.au OR site:livewiremarkets.com OR site:proactiveinvestors.com.au OR site:smallcaps.com.au OR site:sharecafe.com.au OR site:themarketonline.com.au)",
-   "edition": "AU",
-   "via": "google_news"
   }
  ],
  "google_links_resolved": 30,
@@ -2361,18 +2361,18 @@
    "via": "bing_news"
   },
   {
-   "title": "Ion Video restructures video to enable AI to supercharge its use",
-   "link": "https://itwire.com/business-it-news/data/ion-video-restructures-video-to-enable-ai-to-supercharge-its-use/",
-   "published": "2026-03-18T06:10:00+00:00",
-   "snippet": "Melbourne tech company Ion Video says it has solved one of the biggest structural limitations of the internet: video’s incompatibility with AI. The issue for AI is that it can analyse a video and ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
    "title": "ION Video (ASX:IOV): ASX Listed Video Technology Group Takes Its AI Test to US Data Centres",
    "link": "https://kalkinemedia.com/au/stocks/artificial-intelligence/ion-video-asxiov-asx-listed-video-technology-group-takes-its-ai-test-to-us-data-centres",
    "published": "2026-12-21T03:24:00+00:00",
    "snippet": "The commercialisation program centres on a trial with Falls Bridge Energy, which operates a gigawatt-scale campus in West Virginia.",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "Ion Video restructures video to enable AI to supercharge its use",
+   "link": "https://itwire.com/business-it-news/data/ion-video-restructures-video-to-enable-ai-to-supercharge-its-use/",
+   "published": "2026-03-18T06:10:00+00:00",
+   "snippet": "Melbourne tech company Ion Video says it has solved one of the biggest structural limitations of the internet: video’s incompatibility with AI. The issue for AI is that it can analyse a video and ...",
    "query": "\"ION Video\"",
    "via": "bing_news"
   },
@@ -2401,14 +2401,6 @@
    "via": "bing_news"
   },
   {
-   "title": "Ion Video Plans Equity Placement and Option Issue on ASX",
-   "link": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/4646706/ion-video-plans-equity-placement-and-option-issue-on-asx/",
-   "published": "2026-09-16T17:06:00+00:00",
-   "snippet": "An announcement from Ion Video ( (AU:IOV)) is now available. Ion Video Ltd, an ASX-listed video and media technology company trading under the ticker IOV, participates actively in Australia’s public ...",
-   "query": "\"ION Video\"",
-   "via": "bing_news"
-  },
-  {
    "title": "ION Video unlocks a new era of AI-driven video assembly",
    "link": "https://finance.yahoo.com/video/ion-video-unlocks-era-ai-024849090.html",
    "published": "2026-02-25T18:48:00+00:00",
@@ -2417,10 +2409,10 @@
    "via": "bing_news"
   },
   {
-   "title": "ION Video Raises $4.25m to Fund Technology Validation Program",
-   "link": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/4646708/ion-video-raises-4-25m-to-fund-technology-validation-program/",
+   "title": "Ion Video Plans Equity Placement and Option Issue on ASX",
+   "link": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/4646706/ion-video-plans-equity-placement-and-option-issue-on-asx/",
    "published": "2026-09-16T17:06:00+00:00",
-   "snippet": "The latest update is out from Ion Video ( (AU:IOV)). ION Video Ltd has secured firm commitments for a $4.25 million oversubscribed equity placement at $0.40 per share, including $1.2 million from its ...",
+   "snippet": "An announcement from Ion Video ( (AU:IOV)) is now available. Ion Video Ltd, an ASX-listed video and media technology company trading under the ticker IOV, participates actively in Australia’s public ...",
    "query": "\"ION Video\"",
    "via": "bing_news"
   },
@@ -2429,6 +2421,14 @@
    "link": "https://www.sharecafe.com.au/2026/12/16/daily-special-etherstack-ion-video-native-mineral-resources-buxton-resources-talonx-resources/",
    "published": "2026-12-15T17:42:00+00:00",
    "snippet": "The Australian sharemarket extended its losses at midday on Wednesday, with the S&P/ASX 200 falling 118.2 points, or 1.34 per cent, to 8,720.10 at 12.05pm AEDT. All 11 sectors traded lower following a ...",
+   "query": "\"ION Video\"",
+   "via": "bing_news"
+  },
+  {
+   "title": "ION Video Raises $4.25m to Fund Technology Validation Program",
+   "link": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/4646708/ion-video-raises-4-25m-to-fund-technology-validation-program/",
+   "published": "2026-09-16T17:06:00+00:00",
+   "snippet": "The latest update is out from Ion Video ( (AU:IOV)). ION Video Ltd has secured firm commitments for a $4.25 million oversubscribed equity placement at $0.40 per share, including $1.2 million from its ...",
    "query": "\"ION Video\"",
    "via": "bing_news"
   },
